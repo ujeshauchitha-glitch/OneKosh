@@ -1,0 +1,188 @@
+{"id": "m0001", "ts": "2024-12-20T18:33", "source": "email", "sender": "ElectroMart <orders@electromart.example>", "text": "Dear Anil,\nThank you for your purchase from ElectroMart Pune.\nOrder date: 20 Dec 2024\nItem: LG 7 kg front-load washing machine\nOrder total: ₹32,490\nWarranty: 2 years from date of purchase\nThis is a fictional demo email.", "subject": "Your ElectroMart Pune order is confirmed"}
+{"id": "m0002", "ts": "2025-01-10T13:50", "source": "email", "sender": "Kaveri Digital <billing@kaveridigital.example>", "text": "Dear Anil,\nThank you for your purchase from Kaveri Digital.\nOrder date: 10 Jan 2025\nProduct: Dell Inspiron 14 laptop\nOrder total: ₹62,990\nWarranty: 2 years (1 year + 1 year extended)\nThis is a fictional demo email.", "subject": "Your Kaveri Digital order is confirmed"}
+{"id": "m0003", "ts": "2025-01-10T14:48", "source": "email", "sender": "Kaveri Digital <billing@kaveridigital.example>", "text": "Thank you for shopping with Kaveri Digital. Here is a ₹500 store voucher for your next visit.\nVoucher code: KVD-500-LAP\nValid till 31 Mar 2027\nMinimum bill ₹5,000\nThis is a fictional demo email.", "subject": "A thank-you voucher"}
+{"id": "m0004", "ts": "2025-01-12T11:09", "source": "email", "sender": "Dell Care <care@dell-care.example>", "text": "Your Dell Inspiron 14 has been registered. Extended warranty activated. Warranty valid till 10 Jan 2027.", "subject": "Warranty registration successful"}
+{"id": "m0005", "ts": "2025-03-01T16:06", "source": "email", "sender": "Kaveri Motors <sales@kaverimotors.example>", "text": "Thank you for buying your Hyundai Creta, registration MH12 AB 1234.\nVehicle: Hyundai Creta SX petrol\nOn-road price: ₹15,40,000\nWarranty: 3 years or 1,00,000 km\nThis is a fictional demo email.", "subject": "Welcome to the Hyundai family"}
+{"id": "m0006", "ts": "2025-03-02T11:29", "source": "email", "sender": "Kaveri Bank Loans <loans@kaveribank.example>", "text": "Your car loan for Hyundai Creta MH12 AB 1234 is sanctioned.\nLoan amount: ₹6,78,000\nInterest rate: 9.5% p.a.\nTenure: 60 months\nEMI: ₹14,250 on the 5th of every month\nThis is a fictional demo email.", "subject": "Car loan sanctioned"}
+{"id": "m0007", "ts": "2025-10-02T19:39", "source": "email", "sender": "Kaveri Digital <billing@kaveridigital.example>", "text": "Dear Anil,\nThank you for your purchase from Kaveri Digital.\nOrder date: 02 Oct 2025\nProduct: Sony 43 inch LED TV\nOrder total: ₹38,900\nWarranty: 1 year\nThis is a fictional demo email.", "subject": "Your Kaveri Digital order is confirmed"}
+{"id": "m0008", "ts": "2026-01-12T12:48", "source": "email", "sender": "Suraksha Health <renewals@surakshahealth.example>", "text": "Your family floater health policy SHI-55102 is renewed.\nPremium paid: ₹14,400\nCover till: 11 Jan 2027\nThis is a fictional demo email.", "subject": "Policy renewed"}
+{"id": "m0009", "ts": "2026-02-10T12:07", "source": "email", "sender": "CoolHome <orders@coolhome.example>", "text": "Dear Anil,\nThank you for your purchase from CoolHome Appliances.\nOrder date: 10 Feb 2026\nItem: Voltas 1.5 ton inverter split AC\nOrder total: ₹38,990\nWarranty: 1 year comprehensive\nThis is a fictional demo email.", "subject": "Your CoolHome Appliances order is confirmed"}
+{"id": "m0010", "ts": "2026-03-14T17:54", "source": "email", "sender": "Surat Electronics <bill@suratelectronics.example>", "text": "પ્રિય અનિલભાઈ,\nસુરત ઇલેક્ટ્રોનિક્સ માંથી ખરીદી બદલ આભાર.\nબિલ નં. GJ-SRT-20931\nતારીખ: 14 Mar 2026\nવસ્તુ: ગોદરેજ 260 લિટર રેફ્રિજરેટર\nકુલ રકમ: ₹28,500\nવોરંટી: 1 વર્ષ, કોમ્પ્રેસર 10 વર્ષ\nThis is a fictional demo email.", "subject": "તમારું બિલ / Your invoice GJ-SRT-20931"}
+{"id": "m0011", "ts": "2026-03-16T10:24", "source": "email", "sender": "Anil Kulkarni <anil.k@family.example>", "text": "Fwd: પ્રિય અનિલભાઈ,\nસુરત ઇલેક્ટ્રોનિક્સ માંથી ખરીદી બદલ આભાર.\nબિલ નં. GJ-SRT-20931\nતારીખ: 14 Mar 2026\nવસ્તુ: ગોદરેજ 260 લિટર રેફ્રિજરેટર\nકુલ રકમ: ₹28,500\nવોરંટી: 1 વર્ષ, કોમ્પ્રેસર 10 વર્ષ\nThis is a fictional demo email.", "subject": "Fwd: તમારું બિલ / Your invoice GJ-SRT-20931"}
+{"id": "m0012", "ts": "2026-06-22T15:35", "source": "email", "sender": "Kent RO <care@kentro.example>", "text": "Dear Anil,\nThank you for your purchase from Kent RO Store.\nOrder date: 22 Jun 2026\nItem: Kent Grand water purifier RO UV\nOrder total: ₹15,500\nWarranty: 1 year. Change the filter every 6 months.\nThis is a fictional demo email.", "subject": "Your Kent RO Store order is confirmed"}
+{"id": "m0013", "ts": "2026-07-01T09:15", "source": "notif", "sender": "GPay", "text": "₹158 Ramesh Sabzi Wala ko bhej diye UPI se. Ref 446161762446"}
+{"id": "m0014", "ts": "2026-07-02T10:53", "source": "sms", "sender": "VM-KVRBNK", "text": "Use OTP 590570 to log in. Valid for 10 minutes."}
+{"id": "m0015", "ts": "2026-07-03T12:36", "source": "sms", "sender": "AD-SHOPPY", "text": "Mega sale! Get 50% off on all electronics this weekend only. Shop now."}
+{"id": "m0016", "ts": "2026-07-03T13:11", "source": "notif", "sender": "GPay", "text": "Paid ₹396 to UBER INDIA via UPI. UPI Ref 447200356973"}
+{"id": "m0017", "ts": "2026-07-05T09:37", "source": "sms", "sender": "VM-KVRBNK", "text": "EMI 17 of 60 of Rs 14,250 for your car loan A/c XX7710 debited on 05-07-26. Avl Bal Rs 21,920.22"}
+{"id": "m0018", "ts": "2026-07-07T17:51", "source": "sms", "sender": "AD-SUVCRD", "text": "You have spent Rs 825 on your Suvarna Card XX9012 at HP PETROL PUMP PAUD RD on 07-07-26."}
+{"id": "m0019", "ts": "2026-07-08T11:47", "source": "sms", "sender": "VM-MSEDCL", "text": "महावितरण: ग्राहक क्र. 1700XXXX चे July महिन्याचे वीज बिल ₹980 आहे. देय तारीख 19-07-2026."}
+{"id": "m0020", "ts": "2026-07-08T11:52", "source": "notif", "sender": "GPay", "text": "Paid ₹220 to UBER INDIA via UPI. UPI Ref 486044838167"}
+{"id": "m0021", "ts": "2026-07-08T20:40", "source": "sms", "sender": "VM-KVRBNK", "text": "आपके खाते XX4821 से 08-07-26 को ZOMATO पर ₹335 डेबिट हुए। उपलब्ध शेष ₹48,527.62"}
+{"id": "m0022", "ts": "2026-07-09T12:42", "source": "sms", "sender": "VM-KVRBNK", "text": "इस दिवाली भारी छूट! अभी खरीदें और पाएं 40% तक की बचत।"}
+{"id": "m0023", "ts": "2026-07-12T21:43", "source": "sms", "sender": "VM-KVRBNK", "text": "तुमच्या खाते XX4821 मधून 12-07-26 रोजी SHREE KIRANA STORES येथे ₹465 वजा झाले. शिल्लक ₹51,389.79"}
+{"id": "m0024", "ts": "2026-07-14T10:02", "source": "sms", "sender": "AD-SWIGGY", "text": "Use OTP 646729 to log in. Valid for 10 minutes."}
+{"id": "m0025", "ts": "2026-07-15T15:23", "source": "sms", "sender": "VM-KVRBNK", "text": "आपके खाते XX4821 से 15-07-26 को ZOMATO पर ₹592 डेबिट हुए। उपलब्ध शेष ₹14,772.55"}
+{"id": "m0026", "ts": "2026-07-15T16:23", "source": "notif", "sender": "GPay", "text": "Paid ₹546 to SWIGGY via UPI. UPI Ref 413325914985"}
+{"id": "m0027", "ts": "2026-07-18T07:34", "source": "notif", "sender": "GPay", "text": "Autopay of ₹399 to JIO FIBER successful for your broadband plan."}
+{"id": "m0028", "ts": "2026-07-20T18:09", "source": "sms", "sender": "VM-KVRBNK", "text": "तुमच्या खाते XX4821 मधून 20-07-26 रोजी SHREE KIRANA STORES येथे ₹668 वजा झाले. शिल्लक ₹74,331.53"}
+{"id": "m0029", "ts": "2026-07-21T08:07", "source": "sms", "sender": "AD-SUVCRD", "text": "You have spent Rs 119 on your Suvarna Card XX9012 at SPOTIFY INDIA on 21-07-26."}
+{"id": "m0030", "ts": "2026-07-22T13:04", "source": "sms", "sender": "VM-KVRBNK", "text": "तुमच्या खाते XX4821 मधून 22-07-26 रोजी SHREE KIRANA STORES येथे ₹532 वजा झाले. शिल्लक ₹33,263.87"}
+{"id": "m0031", "ts": "2026-07-26T12:15", "source": "notif", "sender": "GPay", "text": "Paid ₹389 to UBER INDIA via UPI. UPI Ref 461356497745"}
+{"id": "m0032", "ts": "2026-07-27T06:56", "source": "sms", "sender": "AD-SUVCRD", "text": "You have spent Rs 649 on your Suvarna Card XX9012 at NETFLIX.COM MUMBAI on 27-07-26."}
+{"id": "m0033", "ts": "2026-07-28T09:09", "source": "sms", "sender": "VM-AIRTEL", "text": "Thank you! Payment of Rs 299 received for your Airtel postpaid bill for July."}
+{"id": "m0034", "ts": "2026-07-28T17:34", "source": "sms", "sender": "VM-KVRBNK", "text": "Rs 3,167 debited from A/c XX4821 on 28-07-26 at DMART KOTHRUD. Avl Bal Rs 24,971.42. Not you? Call 1800-000-0000"}
+{"id": "m0035", "ts": "2026-07-29T21:22", "source": "notif", "sender": "GPay", "text": "Paid ₹129 to UBER INDIA via UPI. UPI Ref 475594900841"}
+{"id": "m0036", "ts": "2026-07-30T10:02", "source": "sms", "sender": "VM-MNGLTD", "text": "MNGL piped gas bill paid: Rs 226 for consumer no. 4410XXXX. Thank you."}
+{"id": "m0037", "ts": "2026-07-30T14:06", "source": "sms", "sender": "VM-KVRBNK", "text": "आपके खाते XX4821 से 30-07-26 को ZOMATO पर ₹765 डेबिट हुए। उपलब्ध शेष ₹83,355.84"}
+{"id": "m0038", "ts": "2026-08-03T21:02", "source": "sms", "sender": "AD-SUVCRD", "text": "You have spent Rs 74,999 on your Suvarna Card XX9012 at FLIPKART INTERNET on 03-08-26."}
+{"id": "m0039", "ts": "2026-08-03T21:05", "source": "email", "sender": "Flipkart <no-reply@flipkart.example>", "text": "Dear Anil,\nThank you for your purchase from Flipkart.\nOrder date: 03 Aug 2026\nItem: Samsung Galaxy S24 smartphone\nOrder total: ₹74,999\nWarranty: 1 year manufacturer warranty\nPayment: No Cost EMI, 6 months x ₹12,500\nEMI processing fee: ₹1,199\nThis is a fictional demo email.", "subject": "Your Flipkart order is confirmed"}
+{"id": "m0040", "ts": "2026-08-04T10:13", "source": "sms", "sender": "AD-AMAZON", "text": "आपका OTP 483009 है। इसे किसी के साथ साझा न करें।"}
+{"id": "m0041", "ts": "2026-08-04T12:47", "source": "sms", "sender": "VM-KVRBNK", "text": "इस दिवाली भारी छूट! अभी खरीदें और पाएं 40% तक की बचत।"}
+{"id": "m0042", "ts": "2026-08-04T13:21", "source": "sms", "sender": "AD-SUVCRD", "text": "You have spent Rs 509 on your Suvarna Card XX9012 at HP PETROL PUMP PAUD RD on 04-08-26."}
+{"id": "m0043", "ts": "2026-08-05T09:08", "source": "sms", "sender": "VM-KVRBNK", "text": "EMI 18 of 60 of Rs 14,250 for your car loan A/c XX7710 debited on 05-08-26. Avl Bal Rs 70,396.38"}
+{"id": "m0044", "ts": "2026-08-05T20:17", "source": "sms", "sender": "+919886701456", "text": "Reached home?"}
+{"id": "m0045", "ts": "2026-08-07T13:04", "source": "sms", "sender": "VM-KVRBNK", "text": "Rs 2,886 debited from A/c XX4821 on 07-08-26 at DMART KOTHRUD. Avl Bal Rs 10,708.89. Not you? Call 1800-000-0000"}
+{"id": "m0046", "ts": "2026-08-08T11:26", "source": "sms", "sender": "VM-MSEDCL", "text": "महावितरण: ग्राहक क्र. 1700XXXX चे August महिन्याचे वीज बिल ₹1,010 आहे. देय तारीख 19-08-2026."}
+{"id": "m0047", "ts": "2026-08-09T17:43", "source": "sms", "sender": "VM-KVRBNK", "text": "உங்கள் கணக்கு XX4821 இலிருந்து 09-08-26 அன்று APOLLO PHARMACY இல் ₹291 பற்று வைக்கப்பட்டது. இருப்பு ₹60,823.72"}
+{"id": "m0048", "ts": "2026-08-09T20:29", "source": "sms", "sender": "+919878112067", "text": "Happy birthday bhai!"}
+{"id": "m0049", "ts": "2026-08-10T12:30", "source": "sms", "sender": "VM-KVRBNK", "text": "Upgrade to our premium plan and get 2 months free."}
+{"id": "m0050", "ts": "2026-08-10T18:52", "source": "sms", "sender": "VM-KVRBNK", "text": "तुमच्या खाते XX4821 मधून 10-08-26 रोजी SHREE KIRANA STORES येथे ₹650 वजा झाले. शिल्लक ₹32,023.35"}
+{"id": "m0051", "ts": "2026-08-12T12:03", "source": "sms", "sender": "VM-KVRBNK", "text": "आपके खाते XX4821 से 12-08-26 को ZOMATO पर ₹731 डेबिट हुए। उपलब्ध शेष ₹78,382.49"}
+{"id": "m0052", "ts": "2026-08-15T10:44", "source": "sms", "sender": "VM-KVRBNK", "text": "உங்கள் கணக்கு XX4821 இலிருந்து 15-08-26 அன்று APOLLO PHARMACY இல் ₹469 பற்று வைக்கப்பட்டது. இருப்பு ₹40,838.94"}
+{"id": "m0053", "ts": "2026-08-16T10:49", "source": "sms", "sender": "VM-KVRBNK", "text": "759434 is your OTP for the transaction. Do not share it with anyone."}
+{"id": "m0054", "ts": "2026-08-18T07:41", "source": "notif", "sender": "GPay", "text": "Autopay of ₹399 to JIO FIBER successful for your broadband plan."}
+{"id": "m0055", "ts": "2026-08-18T14:51", "source": "sms", "sender": "VM-KVRBNK", "text": "तुमच्या खाते XX4821 मधून 18-08-26 रोजी SHREE KIRANA STORES येथे ₹573 वजा झाले. शिल्लक ₹14,480.30"}
+{"id": "m0056", "ts": "2026-08-20T17:16", "source": "notif", "sender": "GPay", "text": "Paid ₹544 to SWIGGY via UPI. UPI Ref 415563006324"}
+{"id": "m0057", "ts": "2026-08-21T08:46", "source": "sms", "sender": "AD-SUVCRD", "text": "You have spent Rs 119 on your Suvarna Card XX9012 at SPOTIFY INDIA on 21-08-26."}
+{"id": "m0058", "ts": "2026-08-23T10:34", "source": "notif", "sender": "GPay", "text": "Paid ₹445 to UBER INDIA via UPI. UPI Ref 444270827023"}
+{"id": "m0059", "ts": "2026-08-24T16:37", "source": "sms", "sender": "VM-KVRBNK", "text": "Rs 2,508 debited from A/c XX4821 on 24-08-26 at DMART KOTHRUD. Avl Bal Rs 71,764.38. Not you? Call 1800-000-0000"}
+{"id": "m0060", "ts": "2026-08-27T06:20", "source": "sms", "sender": "VM-KVRBNK", "text": "आपके खाते XX4821 से नेटफ्लिक्स सदस्यता के लिए ₹649 का भुगतान हुआ। उपलब्ध शेष ₹78,363.51"}
+{"id": "m0061", "ts": "2026-08-28T09:48", "source": "sms", "sender": "VM-AIRTEL", "text": "Thank you! Payment of Rs 299 received for your Airtel postpaid bill for August."}
+{"id": "m0062", "ts": "2026-08-28T12:23", "source": "sms", "sender": "VM-KVRBNK", "text": "आपके खाते XX4821 से 28-08-26 को ZOMATO पर ₹606 डेबिट हुए। उपलब्ध शेष ₹11,719.83"}
+{"id": "m0063", "ts": "2026-08-29T10:29", "source": "notif", "sender": "GPay", "text": "Paid ₹231 to UBER INDIA via UPI. UPI Ref 475408319582"}
+{"id": "m0064", "ts": "2026-08-30T10:54", "source": "sms", "sender": "VM-MNGLTD", "text": "MNGL piped gas bill paid: Rs 226 for consumer no. 4410XXXX. Thank you."}
+{"id": "m0065", "ts": "2026-08-30T17:27", "source": "sms", "sender": "VM-KVRBNK", "text": "உங்கள் கணக்கு XX4821 இலிருந்து 30-08-26 அன்று APOLLO PHARMACY இல் ₹204 பற்று வைக்கப்பட்டது. இருப்பு ₹51,089.84"}
+{"id": "m0066", "ts": "2026-09-05T09:19", "source": "sms", "sender": "VM-KVRBNK", "text": "EMI 19 of 60 of Rs 14,250 for your car loan A/c XX7710 debited on 05-09-26. Avl Bal Rs 47,390.48"}
+{"id": "m0067", "ts": "2026-09-05T12:38", "source": "sms", "sender": "AD-OFFERS", "text": "Upgrade to our premium plan and get 2 months free."}
+{"id": "m0068", "ts": "2026-09-05T20:25", "source": "sms", "sender": "AD-SUVCRD", "text": "You have spent Rs 3,299 on your Suvarna Card XX9012 at FLIPKART INTERNET on 05-09-26."}
+{"id": "m0069", "ts": "2026-09-05T20:45", "source": "email", "sender": "Flipkart <no-reply@flipkart.example>", "text": "प्रिय अनिल जी,\nFlipkart से खरीदारी के लिए धन्यवाद।\nऑर्डर की तारीख: 05 Sep 2026\nवस्तु: बजाज 750 वॉट मिक्सर ग्राइंडर\nकुल राशि: ₹3,299\nवारंटी: 2 वर्ष\nThis is a fictional demo email.", "subject": "आपका ऑर्डर कन्फ़र्म हो गया"}
+{"id": "m0070", "ts": "2026-09-06T10:33", "source": "sms", "sender": "VM-KVRBNK", "text": "तुमच्या खाते XX4821 मधून 06-09-26 रोजी SHREE KIRANA STORES येथे ₹358 वजा झाले. शिल्लक ₹76,590.11"}
+{"id": "m0071", "ts": "2026-09-06T10:52", "source": "sms", "sender": "AD-AMAZON", "text": "Use OTP 154998 to log in. Valid for 10 minutes."}
+{"id": "m0072", "ts": "2026-09-06T14:23", "source": "sms", "sender": "AD-SUVCRD", "text": "You have spent Rs 676 on your Suvarna Card XX9012 at HP PETROL PUMP PAUD RD on 06-09-26."}
+{"id": "m0073", "ts": "2026-09-06T20:28", "source": "sms", "sender": "+919869928123", "text": "Dinner at 8 tonight"}
+{"id": "m0074", "ts": "2026-09-08T11:50", "source": "sms", "sender": "VM-MSEDCL", "text": "महावितरण: ग्राहक क्र. 1700XXXX चे September महिन्याचे वीज बिल ₹1,060 आहे. देय तारीख 19-09-2026."}
+{"id": "m0075", "ts": "2026-09-08T12:19", "source": "sms", "sender": "VM-KVRBNK", "text": "आपके खाते XX4821 से 08-09-26 को ZOMATO पर ₹522 डेबिट हुए। उपलब्ध शेष ₹54,598.67"}
+{"id": "m0076", "ts": "2026-09-10T20:09", "source": "sms", "sender": "+919869706433", "text": "அம்மா, நான் நாளை வருவேன்"}
+{"id": "m0077", "ts": "2026-09-11T12:50", "source": "sms", "sender": "AD-OFFERS", "text": "Your monthly account statement is ready to view in net banking."}
+{"id": "m0078", "ts": "2026-09-12T09:18", "source": "sms", "sender": "VM-KVRBNK", "text": "உங்கள் கணக்கு XX4821 இலிருந்து 12-09-26 அன்று APOLLO PHARMACY இல் ₹419 பற்று வைக்கப்பட்டது. இருப்பு ₹32,123.11"}
+{"id": "m0079", "ts": "2026-09-13T21:11", "source": "notif", "sender": "GPay", "text": "Paid ₹480 to SWIGGY via UPI. UPI Ref 472120844911"}
+{"id": "m0080", "ts": "2026-09-15T06:43", "source": "sms", "sender": "AD-SUVCRD", "text": "You have spent Rs 130 on your Suvarna Card XX9012 at GOOGLE *GOOGLE ONE on 15-09-26."}
+{"id": "m0081", "ts": "2026-09-15T17:08", "source": "sms", "sender": "VM-KVRBNK", "text": "आपके खाते XX4821 से 15-09-26 को ZOMATO पर ₹574 डेबिट हुए। उपलब्ध शेष ₹80,007.70"}
+{"id": "m0082", "ts": "2026-09-16T10:30", "source": "sms", "sender": "AD-SUVCRD", "text": "You have spent Rs 1,227 on your Suvarna Card XX9012 at HP PETROL PUMP PAUD RD on 16-09-26."}
+{"id": "m0083", "ts": "2026-09-17T09:17", "source": "notif", "sender": "GPay", "text": "₹85 Ramesh Sabzi Wala ko bhej diye UPI se. Ref 413003448657"}
+{"id": "m0084", "ts": "2026-09-18T07:29", "source": "notif", "sender": "GPay", "text": "Autopay of ₹399 to JIO FIBER successful for your broadband plan."}
+{"id": "m0085", "ts": "2026-09-18T10:34", "source": "sms", "sender": "AD-AMAZON", "text": "Use OTP 720620 to log in. Valid for 10 minutes."}
+{"id": "m0086", "ts": "2026-09-18T18:13", "source": "notif", "sender": "GPay", "text": "Paid ₹170 to UBER INDIA via UPI. UPI Ref 414231796634"}
+{"id": "m0087", "ts": "2026-09-21T08:55", "source": "sms", "sender": "AD-SUVCRD", "text": "You have spent Rs 119 on your Suvarna Card XX9012 at SPOTIFY INDIA on 21-09-26."}
+{"id": "m0088", "ts": "2026-09-23T20:34", "source": "sms", "sender": "VM-KVRBNK", "text": "आपके खाते XX4821 से 23-09-26 को ZOMATO पर ₹330 डेबिट हुए। उपलब्ध शेष ₹32,652.78"}
+{"id": "m0089", "ts": "2026-09-25T13:22", "source": "sms", "sender": "VM-KVRBNK", "text": "तुमच्या खाते XX4821 मधून 25-09-26 रोजी SHREE KIRANA STORES येथे ₹605 वजा झाले. शिल्लक ₹79,268.84"}
+{"id": "m0090", "ts": "2026-09-27T06:47", "source": "notif", "sender": "GPay", "text": "Autopay of ₹649 to UPI/Netflix/autopay successful."}
+{"id": "m0091", "ts": "2026-09-28T09:04", "source": "sms", "sender": "VM-AIRTEL", "text": "Thank you! Payment of Rs 299 received for your Airtel postpaid bill for September."}
+{"id": "m0092", "ts": "2026-09-29T19:01", "source": "notif", "sender": "GPay", "text": "₹277 Ramesh Sabzi Wala ko bhej diye UPI se. Ref 466361735588"}
+{"id": "m0093", "ts": "2026-09-30T10:09", "source": "sms", "sender": "VM-MNGLTD", "text": "MNGL piped gas bill paid: Rs 226 for consumer no. 4410XXXX. Thank you."}
+{"id": "m0094", "ts": "2026-10-01T12:32", "source": "email", "sender": "Amazon Pay <gc@amazon.example>", "text": "You received an Amazon Pay gift card of ₹2,000.\nClaim code: AMZ-9KQ2-TR77\nValid till 30 Sep 2027\nRedeemable on Amazon\nThis is a fictional demo email.", "subject": "Your Amazon Pay gift card"}
+{"id": "m0095", "ts": "2026-10-01T17:53", "source": "sms", "sender": "VM-KVRBNK", "text": "Rs 1,896 debited from A/c XX4821 on 01-10-26 at DMART KOTHRUD. Avl Bal Rs 72,810.46. Not you? Call 1800-000-0000"}
+{"id": "m0096", "ts": "2026-10-04T21:21", "source": "notif", "sender": "GPay", "text": "Paid ₹161 to UBER INDIA via UPI. UPI Ref 496043337660"}
+{"id": "m0097", "ts": "2026-10-05T09:38", "source": "sms", "sender": "VM-KVRBNK", "text": "EMI 20 of 60 of Rs 14,250 for your car loan A/c XX7710 debited on 05-10-26. Avl Bal Rs 51,345.80"}
+{"id": "m0098", "ts": "2026-10-05T13:20", "source": "notif", "sender": "GPay", "text": "Paid ₹414 to SWIGGY via UPI. UPI Ref 453454170817"}
+{"id": "m0099", "ts": "2026-10-06T12:49", "source": "sms", "sender": "AD-SHOPPY", "text": "Your monthly account statement is ready to view in net banking."}
+{"id": "m0100", "ts": "2026-10-07T20:07", "source": "sms", "sender": "+919827218382", "text": "आई, मी उद्या येतो"}
+{"id": "m0101", "ts": "2026-10-08T10:12", "source": "sms", "sender": "VM-KVRBNK", "text": "106008 is your OTP for the transaction. Do not share it with anyone."}
+{"id": "m0102", "ts": "2026-10-08T10:43", "source": "notif", "sender": "GPay", "text": "₹167 Ramesh Sabzi Wala ko bhej diye UPI se. Ref 475284819641"}
+{"id": "m0103", "ts": "2026-10-08T11:05", "source": "sms", "sender": "VM-MSEDCL", "text": "महावितरण: ग्राहक क्र. 1700XXXX चे October महिन्याचे वीज बिल ₹940 आहे. देय तारीख 19-10-2026."}
+{"id": "m0104", "ts": "2026-10-09T11:13", "source": "sms", "sender": "VM-KVRBNK", "text": "Rs 2,967 debited from A/c XX4821 on 09-10-26 at DMART KOTHRUD. Avl Bal Rs 82,977.29. Not you? Call 1800-000-0000"}
+{"id": "m0105", "ts": "2026-10-12T12:39", "source": "sms", "sender": "AD-OFFERS", "text": "Pre-approved personal loan of Rs 5,00,000 waiting for you. Apply now."}
+{"id": "m0106", "ts": "2026-10-13T13:05", "source": "sms", "sender": "AD-SUVCRD", "text": "You have spent Rs 946 on your Suvarna Card XX9012 at HP PETROL PUMP PAUD RD on 13-10-26."}
+{"id": "m0107", "ts": "2026-10-14T15:15", "source": "sms", "sender": "VM-KVRBNK", "text": "Refund of Rs 499 for your returned order has been credited to A/c XX4821. Avl Bal Rs 41,210.55"}
+{"id": "m0108", "ts": "2026-10-15T06:12", "source": "sms", "sender": "AD-SUVCRD", "text": "You have spent Rs 130 on your Suvarna Card XX9012 at GOOGLE *GOOGLE ONE on 15-10-26."}
+{"id": "m0109", "ts": "2026-10-16T16:51", "source": "notif", "sender": "GPay", "text": "Paid ₹697 to SWIGGY via UPI. UPI Ref 452438615478"}
+{"id": "m0110", "ts": "2026-10-18T07:19", "source": "notif", "sender": "GPay", "text": "Autopay of ₹399 to JIO FIBER successful for your broadband plan."}
+{"id": "m0111", "ts": "2026-10-19T17:09", "source": "sms", "sender": "VM-KVRBNK", "text": "आपके खाते XX4821 से 19-10-26 को ZOMATO पर ₹384 डेबिट हुए। उपलब्ध शेष ₹84,868.78"}
+{"id": "m0112", "ts": "2026-10-20T10:20", "source": "sms", "sender": "AD-SWIGGY", "text": "924489 is your OTP for the transaction. Do not share it with anyone."}
+{"id": "m0113", "ts": "2026-10-20T17:38", "source": "notif", "sender": "GPay", "text": "₹254 Ramesh Sabzi Wala ko bhej diye UPI se. Ref 431045460848"}
+{"id": "m0114", "ts": "2026-10-21T08:37", "source": "sms", "sender": "AD-SUVCRD", "text": "You have spent Rs 119 on your Suvarna Card XX9012 at SPOTIFY INDIA on 21-10-26."}
+{"id": "m0115", "ts": "2026-10-22T11:57", "source": "notif", "sender": "GPay", "text": "Paid ₹197 to UBER INDIA via UPI. UPI Ref 443406350991"}
+{"id": "m0116", "ts": "2026-10-24T17:20", "source": "sms", "sender": "VM-KVRBNK", "text": "Rs 3,113 debited from A/c XX4821 on 24-10-26 at DMART KOTHRUD. Avl Bal Rs 66,090.74. Not you? Call 1800-000-0000"}
+{"id": "m0117", "ts": "2026-10-27T06:29", "source": "sms", "sender": "AD-SUVCRD", "text": "You have spent Rs 649 on your Suvarna Card XX9012 at NETFLIX.COM MUMBAI on 27-10-26."}
+{"id": "m0118", "ts": "2026-10-27T11:18", "source": "sms", "sender": "VM-KVRBNK", "text": "आपके खाते XX4821 से 27-10-26 को ZOMATO पर ₹780 डेबिट हुए। उपलब्ध शेष ₹39,798.73"}
+{"id": "m0119", "ts": "2026-10-28T09:43", "source": "sms", "sender": "VM-AIRTEL", "text": "Thank you! Payment of Rs 299 received for your Airtel postpaid bill for October."}
+{"id": "m0120", "ts": "2026-10-28T15:05", "source": "notif", "sender": "GPay", "text": "₹287 Ramesh Sabzi Wala ko bhej diye UPI se. Ref 463752545085"}
+{"id": "m0121", "ts": "2026-10-29T11:04", "source": "sms", "sender": "VM-KVRBNK", "text": "तुमच्या खाते XX4821 मधून 29-10-26 रोजी SHREE KIRANA STORES येथे ₹553 वजा झाले. शिल्लक ₹17,544.46"}
+{"id": "m0122", "ts": "2026-10-30T09:40", "source": "sms", "sender": "VM-KVRBNK", "text": "आपके खाते XX4821 से 30-10-26 को ZOMATO पर ₹362 डेबिट हुए। उपलब्ध शेष ₹51,909.73"}
+{"id": "m0123", "ts": "2026-10-30T10:53", "source": "sms", "sender": "VM-MNGLTD", "text": "MNGL piped gas bill paid: Rs 226 for consumer no. 4410XXXX. Thank you."}
+{"id": "m0124", "ts": "2026-11-02T17:43", "source": "sms", "sender": "VM-KVRBNK", "text": "आपके खाते XX4821 से 02-11-26 को OM SAI ELECTRICALS पर ₹1,890 डेबिट हुए। उपलब्ध शेष ₹43,153.12"}
+{"id": "m0125", "ts": "2026-11-05T09:01", "source": "sms", "sender": "VM-KVRBNK", "text": "EMI 21 of 60 of Rs 14,250 for your car loan A/c XX7710 debited on 05-11-26. Avl Bal Rs 65,337.21"}
+{"id": "m0126", "ts": "2026-11-05T15:06", "source": "notif", "sender": "GPay", "text": "Paid ₹668 to SWIGGY via UPI. UPI Ref 441170510471"}
+{"id": "m0127", "ts": "2026-11-06T11:09", "source": "sms", "sender": "VM-KVRBNK", "text": "உங்கள் கணக்கு XX4821 இலிருந்து 06-11-26 அன்று APOLLO PHARMACY இல் ₹422 பற்று வைக்கப்பட்டது. இருப்பு ₹48,410.59"}
+{"id": "m0128", "ts": "2026-11-07T12:14", "source": "sms", "sender": "VM-KVRBNK", "text": "Pre-approved personal loan of Rs 5,00,000 waiting for you. Apply now."}
+{"id": "m0129", "ts": "2026-11-08T11:06", "source": "sms", "sender": "VM-MSEDCL", "text": "महावितरण: ग्राहक क्र. 1700XXXX चे November महिन्याचे वीज बिल ₹1,010 आहे. देय तारीख 19-11-2026."}
+{"id": "m0130", "ts": "2026-11-08T20:01", "source": "sms", "sender": "+919828465689", "text": "Call me when free"}
+{"id": "m0131", "ts": "2026-11-10T10:16", "source": "sms", "sender": "VM-KVRBNK", "text": "आपका OTP 846625 है। इसे किसी के साथ साझा न करें।"}
+{"id": "m0132", "ts": "2026-11-10T14:58", "source": "notif", "sender": "GPay", "text": "Paid ₹414 to UBER INDIA via UPI. UPI Ref 498106936925"}
+{"id": "m0133", "ts": "2026-11-11T09:55", "source": "sms", "sender": "VM-KVRBNK", "text": "आपके खाते XX4821 से 11-11-26 को ZOMATO पर ₹591 डेबिट हुए। उपलब्ध शेष ₹84,291.17"}
+{"id": "m0134", "ts": "2026-11-13T10:19", "source": "sms", "sender": "VM-KVRBNK", "text": "तुमच्या खाते XX4821 मधून 13-11-26 रोजी SHREE KIRANA STORES येथे ₹664 वजा झाले. शिल्लक ₹34,657.50"}
+{"id": "m0135", "ts": "2026-11-15T06:55", "source": "sms", "sender": "AD-SUVCRD", "text": "You have spent Rs 130 on your Suvarna Card XX9012 at GOOGLE *GOOGLE ONE on 15-11-26."}
+{"id": "m0136", "ts": "2026-11-17T14:53", "source": "notif", "sender": "GPay", "text": "Paid ₹622 to SWIGGY via UPI. UPI Ref 463412920334"}
+{"id": "m0137", "ts": "2026-11-18T07:38", "source": "notif", "sender": "GPay", "text": "Autopay of ₹399 to JIO FIBER successful for your broadband plan."}
+{"id": "m0138", "ts": "2026-11-19T21:03", "source": "email", "sender": "YouTube Music <no-reply@youtube.example>", "text": "Your YouTube Music Premium free trial has started.\nFree for 1 month, then ₹119 per month.\nYour trial ends on 19 Dec 2026. Cancel anytime before that to avoid being charged.\nThis is a fictional demo email.", "subject": "Welcome to YouTube Music Premium"}
+{"id": "m0139", "ts": "2026-11-20T09:31", "source": "email", "sender": "Myntra <gifts@myntra.example>", "text": "Happy Birthday, Anil!\nHere is a Myntra gift card worth ₹1,000.\nGift card code: MYN-GC-7Q2K9\nValid till 24 Dec 2026\nValid on Myntra app and website\nThis is a fictional demo email.", "subject": "Myntra gift card for you"}
+{"id": "m0140", "ts": "2026-11-20T10:51", "source": "email", "sender": "Kaveri General Insurance <motor@kaverigi.example>", "text": "அன்புள்ள அனில், உங்கள் வாகன காப்பீடு (MH12 AB 1234) 2 மார்ச் 2027 அன்று புதுப்பிக்கப்பட வேண்டும்.\nபிரீமியம் தொகை: ₹9,850\nபாலிசி எண்: TN-MTR-4471902\nThis is a fictional demo email.", "subject": "வாகன காப்பீடு புதுப்பித்தல்"}
+{"id": "m0141", "ts": "2026-11-20T16:57", "source": "notif", "sender": "GPay", "text": "₹257 Ramesh Sabzi Wala ko bhej diye UPI se. Ref 435515335701"}
+{"id": "m0142", "ts": "2026-11-21T08:53", "source": "sms", "sender": "AD-SUVCRD", "text": "You have spent Rs 119 on your Suvarna Card XX9012 at SPOTIFY INDIA on 21-11-26."}
+{"id": "m0143", "ts": "2026-11-21T15:27", "source": "sms", "sender": "VM-KVRBNK", "text": "உங்கள் கணக்கு XX4821 இலிருந்து 21-11-26 அன்று APOLLO PHARMACY இல் ₹774 பற்று வைக்கப்பட்டது. இருப்பு ₹41,989.98"}
+{"id": "m0144", "ts": "2026-11-22T10:22", "source": "sms", "sender": "AD-SWIGGY", "text": "Use OTP 792237 to log in. Valid for 10 minutes."}
+{"id": "m0145", "ts": "2026-11-24T15:13", "source": "notif", "sender": "GPay", "text": "Paid ₹216 to UBER INDIA via UPI. UPI Ref 439819288338"}
+{"id": "m0146", "ts": "2026-11-25T18:51", "source": "email", "sender": "BookMyShow <offers@bookmyshow.example>", "text": "Your movie voucher worth ₹200 is here.\nVoucher code: BMS-200-XK4\nValid till 10 Jan 2027 on BookMyShow\nThis is a fictional demo email.", "subject": "A movie on us"}
+{"id": "m0147", "ts": "2026-11-27T06:59", "source": "sms", "sender": "VM-KVRBNK", "text": "आपके खाते XX4821 से नेटफ्लिक्स सदस्यता के लिए ₹649 का भुगतान हुआ। उपलब्ध शेष ₹15,496.72"}
+{"id": "m0148", "ts": "2026-11-27T20:32", "source": "notif", "sender": "GPay", "text": "Paid ₹184 to UBER INDIA via UPI. UPI Ref 491344379062"}
+{"id": "m0149", "ts": "2026-11-28T09:20", "source": "sms", "sender": "VM-AIRTEL", "text": "Thank you! Payment of Rs 299 received for your Airtel postpaid bill for November."}
+{"id": "m0150", "ts": "2026-11-28T12:51", "source": "sms", "sender": "VM-KVRBNK", "text": "तुमच्या खाते XX4821 मधून 28-11-26 रोजी ANNAPURNA STEEL AND UTENSILS येथे ₹2,150 वजा झाले. शिल्लक ₹65,995.16"}
+{"id": "m0151", "ts": "2026-11-28T20:28", "source": "sms", "sender": "VM-KVRBNK", "text": "உங்கள் கணக்கு XX4821 இலிருந்து 28-11-26 அன்று APOLLO PHARMACY இல் ₹811 பற்று வைக்கப்பட்டது. இருப்பு ₹19,515.26"}
+{"id": "m0152", "ts": "2026-11-30T10:59", "source": "sms", "sender": "VM-MNGLTD", "text": "MNGL piped gas bill paid: Rs 226 for consumer no. 4410XXXX. Thank you."}
+{"id": "m0153", "ts": "2026-12-01T08:43", "source": "sms", "sender": "AD-SUVCRD", "text": "Cashback alert! ₹50 Uber voucher credited for your Suvarna Card spends. Code UBR50SUV. Valid till 20-12-2026."}
+{"id": "m0154", "ts": "2026-12-01T15:04", "source": "notif", "sender": "GPay", "text": "Paid ₹483 to SWIGGY via UPI. UPI Ref 438599995753"}
+{"id": "m0155", "ts": "2026-12-02T16:06", "source": "notif", "sender": "GPay", "text": "Paid ₹328 to UBER INDIA via UPI. UPI Ref 477218085038"}
+{"id": "m0156", "ts": "2026-12-03T11:16", "source": "email", "sender": "Apollo Pharmacy <offers@apollo.example>", "text": "आपके लिए ₹100 की छूट। कूपन कोड: APL100\nन्यूनतम ऑर्डर ₹499\n15 जनवरी 2027 तक मान्य\nThis is a fictional demo email.", "subject": "आपका कूपन"}
+{"id": "m0157", "ts": "2026-12-03T16:36", "source": "email", "sender": "Amazon Pay <gc@amazon.example>", "text": "₹650 has been used from your Amazon Pay gift card on your order.\nRemaining balance: ₹1,350\nThis is a fictional demo email.", "subject": "Gift card balance updated"}
+{"id": "m0158", "ts": "2026-12-03T19:25", "source": "notif", "sender": "GPay", "text": "Paid ₹443 to SWIGGY via UPI. UPI Ref 455037163438"}
+{"id": "m0159", "ts": "2026-12-05T09:24", "source": "sms", "sender": "VM-KVRBNK", "text": "EMI 22 of 60 of Rs 14,250 for your car loan A/c XX7710 debited on 05-12-26. Avl Bal Rs 8,407.91"}
+{"id": "m0160", "ts": "2026-12-05T19:26", "source": "sms", "sender": "AD-ZOMATO", "text": "Flat ₹100 off on your next Zomato order. Use code ZOMSAVE100. Min order ₹249. Valid till 15 Dec 2026."}
+{"id": "m0161", "ts": "2026-12-08T11:52", "source": "sms", "sender": "VM-MSEDCL", "text": "महावितरण: ग्राहक क्र. 1700XXXX चे December महिन्याचे वीज बिल ₹1,240 आहे. देय तारीख 19-12-2026."}
+{"id": "m0162", "ts": "2026-12-08T12:53", "source": "sms", "sender": "AD-OFFERS", "text": "Mega sale! Get 50% off on all electronics this weekend only. Shop now."}
+{"id": "m0163", "ts": "2026-12-08T20:50", "source": "notif", "sender": "GPay", "text": "₹121 Ramesh Sabzi Wala ko bhej diye UPI se. Ref 475169875624"}
+{"id": "m0164", "ts": "2026-12-09T13:30", "source": "sms", "sender": "VM-KVRBNK", "text": "तुमच्या खाते XX4821 मधून 09-12-26 रोजी SHREE KIRANA STORES येथे ₹382 वजा झाले. शिल्लक ₹34,055.30"}
+{"id": "m0165", "ts": "2026-12-10T13:26", "source": "sms", "sender": "AD-SWIGGY", "text": "Swiggy पर आपके लिए ₹150 की छूट! कूपन कोड: SWG150 | न्यूनतम ऑर्डर ₹299 | 31 दिसंबर तक मान्य"}
+{"id": "m0166", "ts": "2026-12-11T11:02", "source": "notif", "sender": "GPay", "text": "₹279 Ramesh Sabzi Wala ko bhej diye UPI se. Ref 449189051703"}
+{"id": "m0167", "ts": "2026-12-11T18:09", "source": "sms", "sender": "VM-KVRBNK", "text": "Rs 1,249 debited from A/c XX4821 on 11-12-26 at SHREE HARDWARE AND ELECTRICALS. Avl Bal Rs 33,809.80. Not you? Call 1800-000-0000"}
+{"id": "m0168", "ts": "2026-12-12T09:05", "source": "notif", "sender": "GPay", "text": "Paid ₹401 to SWIGGY via UPI. UPI Ref 495248254530"}
+{"id": "m0169", "ts": "2026-12-12T09:24", "source": "email", "sender": "Suraksha Health <renewals@surakshahealth.example>", "text": "प्रिय अनिल जी, आपकी फैमिली फ्लोटर पॉलिसी SHI-55102 का नवीनीकरण 12 जनवरी 2027 को देय है।\nप्रीमियम: ₹14,400\nThis is a fictional demo email.", "subject": "पॉलिसी नवीनीकरण अनुस्मारक"}
+{"id": "m0170", "ts": "2026-12-12T10:07", "source": "email", "sender": "Amazon.in <order-update@amazon.example>", "text": "Dear Anil,\nThank you for your purchase from Amazon.\nOrder date: 12 Dec 2026\nItem: Pigeon electric kettle 1.5 L\nOrder total: ₹1,199\nWarranty: 1 year\nReturn window closes on 22 Dec 2026\nThis is a fictional demo email.", "subject": "Your Amazon order is confirmed"}
+{"id": "m0171", "ts": "2026-12-12T10:23", "source": "sms", "sender": "AD-AMAZON", "text": "आपका OTP 840518 है। इसे किसी के साथ साझा न करें।"}
+{"id": "m0172", "ts": "2026-12-12T10:43", "source": "sms", "sender": "AD-SUVCRD", "text": "You have spent Rs 1,199 on your Suvarna Card XX9012 at AMAZON PAY INDIA on 12-12-26."}
+{"id": "m0173", "ts": "2026-12-12T20:38", "source": "sms", "sender": "VM-KVRBNK", "text": "आपके खाते XX4821 से 12-12-26 को ZOMATO पर ₹540 डेबिट हुए। उपलब्ध शेष ₹22,887.54"}
+{"id": "m0174", "ts": "2026-12-13T09:47", "source": "sms", "sender": "AD-AMAZON", "text": "Your Amazon order with Pigeon electric kettle has been shipped and will arrive tomorrow."}
+{"id": "m0175", "ts": "2026-12-14T18:29", "source": "sms", "sender": "AD-AMAZON", "text": "Delivered: your Pigeon electric kettle was delivered today."}
+{"id": "m0176", "ts": "2026-12-15T06:18", "source": "sms", "sender": "AD-SUVCRD", "text": "You have spent Rs 130 on your Suvarna Card XX9012 at GOOGLE *GOOGLE ONE on 15-12-26."}
+{"id": "m0177", "ts": "2026-12-18T07:59", "source": "sms", "sender": "JD-JIOINF", "text": "आपका ₹399 का JioFiber ऑटोपे अपर्याप्त शेष राशि के कारण विफल हो गया। कृपया सेवा बाधित होने से पहले भुगतान करें।"}
+{"id": "m0178", "ts": "2026-12-20T18:58", "source": "sms", "sender": "AD-SUVCRD", "text": "You have spent Rs 573 on your Suvarna Card XX9012 at HP PETROL PUMP PAUD RD on 20-12-26."}
+{"id": "m0179", "ts": "2026-12-21T08:42", "source": "sms", "sender": "AD-SUVCRD", "text": "You have spent Rs 119 on your Suvarna Card XX9012 at SPOTIFY INDIA on 21-12-26."}
+{"id": "m0180", "ts": "2026-12-21T15:33", "source": "sms", "sender": "VM-KVRBNK", "text": "आपके खाते XX4821 से 21-12-26 को ZOMATO पर ₹434 डेबिट हुए। उपलब्ध शेष ₹81,842.14"}
+{"id": "m0181", "ts": "2026-12-22T19:01", "source": "notif", "sender": "GPay", "text": "₹241 Ramesh Sabzi Wala ko bhej diye UPI se. Ref 450958811535"}
+{"id": "m0182", "ts": "2026-12-23T09:23", "source": "sms", "sender": "AD-SUVCRD", "text": "You have spent Rs 881 on your Suvarna Card XX9012 at HP PETROL PUMP PAUD RD on 23-12-26."}
+{"id": "m0183", "ts": "2026-12-24T10:20", "source": "sms", "sender": "AD-SWIGGY", "text": "965828 is your OTP for the transaction. Do not share it with anyone."}
+{"id": "m0184", "ts": "2026-12-26T16:21", "source": "notif", "sender": "GPay", "text": "Paid ₹372 to UBER INDIA via UPI. UPI Ref 410943700500"}
+{"id": "m0185", "ts": "2026-12-27T06:05", "source": "notif", "sender": "GPay", "text": "Autopay of ₹699 to UPI/Netflix/autopay successful."}
+{"id": "m0186", "ts": "2026-12-27T14:57", "source": "sms", "sender": "VM-KVRBNK", "text": "Rs 2,873 debited from A/c XX4821 on 27-12-26 at DMART KOTHRUD. Avl Bal Rs 35,822.74. Not you? Call 1800-000-0000"}
+{"id": "m0187", "ts": "2026-12-28T09:43", "source": "sms", "sender": "VM-AIRTEL", "text": "Thank you! Payment of Rs 299 received for your Airtel postpaid bill for December."}
+{"id": "m0188", "ts": "2026-12-30T10:36", "source": "sms", "sender": "VM-MNGLTD", "text": "MNGL piped gas bill paid: Rs 226 for consumer no. 4410XXXX. Thank you."}

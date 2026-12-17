@@ -1,0 +1,48 @@
+# secrets: the Param 2 key and the phone pairing token never go to GitHub
+.env
+*.env
+!.env.example
+backend/.secret.key
+android/app/src/main/assets/pairing.txt
+archive/web-prototype/android/app/src/main/assets/pairing.txt
+
+# local data written while running (user answers, consents)
+backend/onekosh.db
+backend/onekosh.db-*
+
+# python
+__pycache__/
+*.pyc
+
+# node / old web prototype build outputs
+node_modules/
+archive/web-prototype/dist/
+archive/web-prototype/android/app/build/
+archive/web-prototype/android/.gradle/
+archive/web-prototype/android/build/
+archive/web-prototype/android/local.properties
+archive/web-prototype/android/app/src/main/assets/public/
+
+# native app build outputs
+android/.gradle/
+android/.kotlin/
+android/app/build/
+android/build/
+android/local.properties
+
+# APKs: only the release copy is kept
+*.apk
+!release/*.apk
+release/OneKosh-paired.apk
+
+# video work files (the final video is docs/OneKosh-demo.mp4)
+video/build/
+video/rec/
+video/OneKosh-demo.mp4
+
+# editors / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db

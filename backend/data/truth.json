@@ -1,0 +1,1683 @@
+{
+ "m0001": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "ElectroMart",
+  "durable": true,
+  "category": "washing_machine",
+  "shop": "online",
+  "amount": 32490
+ },
+ "m0002": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Kaveri Digital",
+  "durable": true,
+  "category": "laptop",
+  "shop": "online",
+  "amount": 62990
+ },
+ "m0003": {
+  "type": "coupon",
+  "lang": "en",
+  "merchant": "Kaveri Digital",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "value": 500,
+  "valid_till": "2027-03-31"
+ },
+ "m0004": {
+  "type": "warranty_registered",
+  "lang": "en",
+  "merchant": "Dell",
+  "durable": null,
+  "category": "laptop",
+  "shop": null
+ },
+ "m0005": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Kaveri Motors",
+  "durable": true,
+  "category": "car",
+  "shop": "auto",
+  "amount": 1540000
+ },
+ "m0006": {
+  "type": "emi",
+  "lang": "en",
+  "merchant": "Car loan",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "amount": 14250
+ },
+ "m0007": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Kaveri Digital",
+  "durable": true,
+  "category": "television",
+  "shop": "online",
+  "amount": 38900
+ },
+ "m0008": {
+  "type": "subscription",
+  "lang": "en",
+  "merchant": "Suraksha Health",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "amount": 14400
+ },
+ "m0009": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "CoolHome",
+  "durable": true,
+  "category": "air_conditioner",
+  "shop": "online",
+  "amount": 38990
+ },
+ "m0010": {
+  "type": "purchase",
+  "lang": "gu",
+  "merchant": "Surat Electronics",
+  "durable": true,
+  "category": "refrigerator",
+  "shop": "online",
+  "amount": 28500,
+  "dup_group": "fridge"
+ },
+ "m0011": {
+  "type": "purchase",
+  "lang": "gu",
+  "merchant": "Surat Electronics",
+  "durable": true,
+  "category": "refrigerator",
+  "shop": "online",
+  "amount": 28500,
+  "dup_group": "fridge"
+ },
+ "m0012": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Kent RO",
+  "durable": true,
+  "category": "water_purifier",
+  "shop": "online",
+  "amount": 15500
+ },
+ "m0013": {
+  "type": "purchase",
+  "lang": "hinglish",
+  "merchant": "Sabzi",
+  "durable": false,
+  "category": null,
+  "shop": "grocery",
+  "amount": 158
+ },
+ "m0014": {
+  "type": "otp",
+  "lang": "en",
+  "merchant": null,
+  "durable": null,
+  "category": null,
+  "shop": null
+ },
+ "m0015": {
+  "type": "other",
+  "lang": "en",
+  "merchant": null,
+  "durable": null,
+  "category": null,
+  "shop": null
+ },
+ "m0016": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Uber",
+  "durable": false,
+  "category": null,
+  "shop": "food",
+  "amount": 396
+ },
+ "m0017": {
+  "type": "emi",
+  "lang": "en",
+  "merchant": "Car loan",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "amount": 14250
+ },
+ "m0018": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "HP Petrol",
+  "durable": false,
+  "category": null,
+  "shop": "fuel",
+  "amount": 825
+ },
+ "m0019": {
+  "type": "bill",
+  "lang": "mr",
+  "merchant": "MSEDCL",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "amount": 980,
+  "due": "2026-07-19"
+ },
+ "m0020": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Uber",
+  "durable": false,
+  "category": null,
+  "shop": "food",
+  "amount": 220
+ },
+ "m0021": {
+  "type": "purchase",
+  "lang": "hi",
+  "merchant": "Zomato",
+  "durable": false,
+  "category": null,
+  "shop": "food",
+  "amount": 335
+ },
+ "m0022": {
+  "type": "other",
+  "lang": "en",
+  "merchant": null,
+  "durable": null,
+  "category": null,
+  "shop": null
+ },
+ "m0023": {
+  "type": "purchase",
+  "lang": "mr",
+  "merchant": "Shree Kirana",
+  "durable": false,
+  "category": null,
+  "shop": "grocery",
+  "amount": 465
+ },
+ "m0024": {
+  "type": "otp",
+  "lang": "en",
+  "merchant": null,
+  "durable": null,
+  "category": null,
+  "shop": null
+ },
+ "m0025": {
+  "type": "purchase",
+  "lang": "hi",
+  "merchant": "Zomato",
+  "durable": false,
+  "category": null,
+  "shop": "food",
+  "amount": 592
+ },
+ "m0026": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Swiggy",
+  "durable": false,
+  "category": null,
+  "shop": "food",
+  "amount": 546
+ },
+ "m0027": {
+  "type": "subscription",
+  "lang": "en",
+  "merchant": "Jio Fiber",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "amount": 399
+ },
+ "m0028": {
+  "type": "purchase",
+  "lang": "mr",
+  "merchant": "Shree Kirana",
+  "durable": false,
+  "category": null,
+  "shop": "grocery",
+  "amount": 668
+ },
+ "m0029": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Spotify",
+  "durable": false,
+  "category": null,
+  "shop": "online",
+  "amount": 119
+ },
+ "m0030": {
+  "type": "purchase",
+  "lang": "mr",
+  "merchant": "Shree Kirana",
+  "durable": false,
+  "category": null,
+  "shop": "grocery",
+  "amount": 532
+ },
+ "m0031": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Uber",
+  "durable": false,
+  "category": null,
+  "shop": "food",
+  "amount": 389
+ },
+ "m0032": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Netflix",
+  "durable": false,
+  "category": null,
+  "shop": "online",
+  "amount": 649
+ },
+ "m0033": {
+  "type": "subscription",
+  "lang": "en",
+  "merchant": "Airtel",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "amount": 299
+ },
+ "m0034": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "DMart",
+  "durable": false,
+  "category": null,
+  "shop": "grocery",
+  "amount": 3167
+ },
+ "m0035": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Uber",
+  "durable": false,
+  "category": null,
+  "shop": "food",
+  "amount": 129
+ },
+ "m0036": {
+  "type": "bill",
+  "lang": "en",
+  "merchant": "MNGL",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "amount": 226
+ },
+ "m0037": {
+  "type": "purchase",
+  "lang": "hi",
+  "merchant": "Zomato",
+  "durable": false,
+  "category": null,
+  "shop": "food",
+  "amount": 765
+ },
+ "m0038": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Flipkart",
+  "durable": true,
+  "category": "smartphone",
+  "shop": "online",
+  "amount": 74999
+ },
+ "m0039": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Flipkart",
+  "durable": true,
+  "category": "smartphone",
+  "shop": "online",
+  "amount": 74999
+ },
+ "m0040": {
+  "type": "otp",
+  "lang": "en",
+  "merchant": null,
+  "durable": null,
+  "category": null,
+  "shop": null
+ },
+ "m0041": {
+  "type": "other",
+  "lang": "en",
+  "merchant": null,
+  "durable": null,
+  "category": null,
+  "shop": null
+ },
+ "m0042": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "HP Petrol",
+  "durable": false,
+  "category": null,
+  "shop": "fuel",
+  "amount": 509
+ },
+ "m0043": {
+  "type": "emi",
+  "lang": "en",
+  "merchant": "Car loan",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "amount": 14250
+ },
+ "m0044": {
+  "type": "personal",
+  "lang": "en",
+  "merchant": null,
+  "durable": null,
+  "category": null,
+  "shop": null
+ },
+ "m0045": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "DMart",
+  "durable": false,
+  "category": null,
+  "shop": "grocery",
+  "amount": 2886
+ },
+ "m0046": {
+  "type": "bill",
+  "lang": "mr",
+  "merchant": "MSEDCL",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "amount": 1010,
+  "due": "2026-08-19"
+ },
+ "m0047": {
+  "type": "purchase",
+  "lang": "ta",
+  "merchant": "Apollo Pharmacy",
+  "durable": false,
+  "category": null,
+  "shop": "pharmacy",
+  "amount": 291
+ },
+ "m0048": {
+  "type": "personal",
+  "lang": "en",
+  "merchant": null,
+  "durable": null,
+  "category": null,
+  "shop": null
+ },
+ "m0049": {
+  "type": "other",
+  "lang": "en",
+  "merchant": null,
+  "durable": null,
+  "category": null,
+  "shop": null
+ },
+ "m0050": {
+  "type": "purchase",
+  "lang": "mr",
+  "merchant": "Shree Kirana",
+  "durable": false,
+  "category": null,
+  "shop": "grocery",
+  "amount": 650
+ },
+ "m0051": {
+  "type": "purchase",
+  "lang": "hi",
+  "merchant": "Zomato",
+  "durable": false,
+  "category": null,
+  "shop": "food",
+  "amount": 731
+ },
+ "m0052": {
+  "type": "purchase",
+  "lang": "ta",
+  "merchant": "Apollo Pharmacy",
+  "durable": false,
+  "category": null,
+  "shop": "pharmacy",
+  "amount": 469
+ },
+ "m0053": {
+  "type": "otp",
+  "lang": "en",
+  "merchant": null,
+  "durable": null,
+  "category": null,
+  "shop": null
+ },
+ "m0054": {
+  "type": "subscription",
+  "lang": "en",
+  "merchant": "Jio Fiber",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "amount": 399
+ },
+ "m0055": {
+  "type": "purchase",
+  "lang": "mr",
+  "merchant": "Shree Kirana",
+  "durable": false,
+  "category": null,
+  "shop": "grocery",
+  "amount": 573
+ },
+ "m0056": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Swiggy",
+  "durable": false,
+  "category": null,
+  "shop": "food",
+  "amount": 544
+ },
+ "m0057": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Spotify",
+  "durable": false,
+  "category": null,
+  "shop": "online",
+  "amount": 119
+ },
+ "m0058": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Uber",
+  "durable": false,
+  "category": null,
+  "shop": "food",
+  "amount": 445
+ },
+ "m0059": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "DMart",
+  "durable": false,
+  "category": null,
+  "shop": "grocery",
+  "amount": 2508
+ },
+ "m0060": {
+  "type": "subscription",
+  "lang": "hi",
+  "merchant": "Netflix",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "amount": 649
+ },
+ "m0061": {
+  "type": "subscription",
+  "lang": "en",
+  "merchant": "Airtel",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "amount": 299
+ },
+ "m0062": {
+  "type": "purchase",
+  "lang": "hi",
+  "merchant": "Zomato",
+  "durable": false,
+  "category": null,
+  "shop": "food",
+  "amount": 606
+ },
+ "m0063": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Uber",
+  "durable": false,
+  "category": null,
+  "shop": "food",
+  "amount": 231
+ },
+ "m0064": {
+  "type": "bill",
+  "lang": "en",
+  "merchant": "MNGL",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "amount": 226
+ },
+ "m0065": {
+  "type": "purchase",
+  "lang": "ta",
+  "merchant": "Apollo Pharmacy",
+  "durable": false,
+  "category": null,
+  "shop": "pharmacy",
+  "amount": 204
+ },
+ "m0066": {
+  "type": "emi",
+  "lang": "en",
+  "merchant": "Car loan",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "amount": 14250
+ },
+ "m0067": {
+  "type": "other",
+  "lang": "en",
+  "merchant": null,
+  "durable": null,
+  "category": null,
+  "shop": null
+ },
+ "m0068": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Flipkart",
+  "durable": true,
+  "category": "mixer_grinder",
+  "shop": "online",
+  "amount": 3299
+ },
+ "m0069": {
+  "type": "purchase",
+  "lang": "hi",
+  "merchant": "Flipkart",
+  "durable": true,
+  "category": "mixer_grinder",
+  "shop": "online",
+  "amount": 3299
+ },
+ "m0070": {
+  "type": "purchase",
+  "lang": "mr",
+  "merchant": "Shree Kirana",
+  "durable": false,
+  "category": null,
+  "shop": "grocery",
+  "amount": 358
+ },
+ "m0071": {
+  "type": "otp",
+  "lang": "en",
+  "merchant": null,
+  "durable": null,
+  "category": null,
+  "shop": null
+ },
+ "m0072": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "HP Petrol",
+  "durable": false,
+  "category": null,
+  "shop": "fuel",
+  "amount": 676
+ },
+ "m0073": {
+  "type": "personal",
+  "lang": "en",
+  "merchant": null,
+  "durable": null,
+  "category": null,
+  "shop": null
+ },
+ "m0074": {
+  "type": "bill",
+  "lang": "mr",
+  "merchant": "MSEDCL",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "amount": 1060,
+  "due": "2026-09-19"
+ },
+ "m0075": {
+  "type": "purchase",
+  "lang": "hi",
+  "merchant": "Zomato",
+  "durable": false,
+  "category": null,
+  "shop": "food",
+  "amount": 522
+ },
+ "m0076": {
+  "type": "personal",
+  "lang": "en",
+  "merchant": null,
+  "durable": null,
+  "category": null,
+  "shop": null
+ },
+ "m0077": {
+  "type": "other",
+  "lang": "en",
+  "merchant": null,
+  "durable": null,
+  "category": null,
+  "shop": null
+ },
+ "m0078": {
+  "type": "purchase",
+  "lang": "ta",
+  "merchant": "Apollo Pharmacy",
+  "durable": false,
+  "category": null,
+  "shop": "pharmacy",
+  "amount": 419
+ },
+ "m0079": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Swiggy",
+  "durable": false,
+  "category": null,
+  "shop": "food",
+  "amount": 480
+ },
+ "m0080": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Google One",
+  "durable": false,
+  "category": null,
+  "shop": "online",
+  "amount": 130
+ },
+ "m0081": {
+  "type": "purchase",
+  "lang": "hi",
+  "merchant": "Zomato",
+  "durable": false,
+  "category": null,
+  "shop": "food",
+  "amount": 574
+ },
+ "m0082": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "HP Petrol",
+  "durable": false,
+  "category": null,
+  "shop": "fuel",
+  "amount": 1227
+ },
+ "m0083": {
+  "type": "purchase",
+  "lang": "hinglish",
+  "merchant": "Sabzi",
+  "durable": false,
+  "category": null,
+  "shop": "grocery",
+  "amount": 85
+ },
+ "m0084": {
+  "type": "subscription",
+  "lang": "en",
+  "merchant": "Jio Fiber",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "amount": 399
+ },
+ "m0085": {
+  "type": "otp",
+  "lang": "en",
+  "merchant": null,
+  "durable": null,
+  "category": null,
+  "shop": null
+ },
+ "m0086": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Uber",
+  "durable": false,
+  "category": null,
+  "shop": "food",
+  "amount": 170
+ },
+ "m0087": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Spotify",
+  "durable": false,
+  "category": null,
+  "shop": "online",
+  "amount": 119
+ },
+ "m0088": {
+  "type": "purchase",
+  "lang": "hi",
+  "merchant": "Zomato",
+  "durable": false,
+  "category": null,
+  "shop": "food",
+  "amount": 330
+ },
+ "m0089": {
+  "type": "purchase",
+  "lang": "mr",
+  "merchant": "Shree Kirana",
+  "durable": false,
+  "category": null,
+  "shop": "grocery",
+  "amount": 605
+ },
+ "m0090": {
+  "type": "subscription",
+  "lang": "en",
+  "merchant": "Netflix",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "amount": 649
+ },
+ "m0091": {
+  "type": "subscription",
+  "lang": "en",
+  "merchant": "Airtel",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "amount": 299
+ },
+ "m0092": {
+  "type": "purchase",
+  "lang": "hinglish",
+  "merchant": "Sabzi",
+  "durable": false,
+  "category": null,
+  "shop": "grocery",
+  "amount": 277
+ },
+ "m0093": {
+  "type": "bill",
+  "lang": "en",
+  "merchant": "MNGL",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "amount": 226
+ },
+ "m0094": {
+  "type": "coupon",
+  "lang": "en",
+  "merchant": "Amazon",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "value": 2000,
+  "valid_till": "2027-09-30"
+ },
+ "m0095": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "DMart",
+  "durable": false,
+  "category": null,
+  "shop": "grocery",
+  "amount": 1896
+ },
+ "m0096": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Uber",
+  "durable": false,
+  "category": null,
+  "shop": "food",
+  "amount": 161
+ },
+ "m0097": {
+  "type": "emi",
+  "lang": "en",
+  "merchant": "Car loan",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "amount": 14250
+ },
+ "m0098": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Swiggy",
+  "durable": false,
+  "category": null,
+  "shop": "food",
+  "amount": 414
+ },
+ "m0099": {
+  "type": "other",
+  "lang": "en",
+  "merchant": null,
+  "durable": null,
+  "category": null,
+  "shop": null
+ },
+ "m0100": {
+  "type": "personal",
+  "lang": "en",
+  "merchant": null,
+  "durable": null,
+  "category": null,
+  "shop": null
+ },
+ "m0101": {
+  "type": "otp",
+  "lang": "en",
+  "merchant": null,
+  "durable": null,
+  "category": null,
+  "shop": null
+ },
+ "m0102": {
+  "type": "purchase",
+  "lang": "hinglish",
+  "merchant": "Sabzi",
+  "durable": false,
+  "category": null,
+  "shop": "grocery",
+  "amount": 167
+ },
+ "m0103": {
+  "type": "bill",
+  "lang": "mr",
+  "merchant": "MSEDCL",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "amount": 940,
+  "due": "2026-10-19"
+ },
+ "m0104": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "DMart",
+  "durable": false,
+  "category": null,
+  "shop": "grocery",
+  "amount": 2967
+ },
+ "m0105": {
+  "type": "other",
+  "lang": "en",
+  "merchant": null,
+  "durable": null,
+  "category": null,
+  "shop": null
+ },
+ "m0106": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "HP Petrol",
+  "durable": false,
+  "category": null,
+  "shop": "fuel",
+  "amount": 946
+ },
+ "m0107": {
+  "type": "refund",
+  "lang": "en",
+  "merchant": "Amazon",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "amount": 499
+ },
+ "m0108": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Google One",
+  "durable": false,
+  "category": null,
+  "shop": "online",
+  "amount": 130
+ },
+ "m0109": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Swiggy",
+  "durable": false,
+  "category": null,
+  "shop": "food",
+  "amount": 697
+ },
+ "m0110": {
+  "type": "subscription",
+  "lang": "en",
+  "merchant": "Jio Fiber",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "amount": 399
+ },
+ "m0111": {
+  "type": "purchase",
+  "lang": "hi",
+  "merchant": "Zomato",
+  "durable": false,
+  "category": null,
+  "shop": "food",
+  "amount": 384
+ },
+ "m0112": {
+  "type": "otp",
+  "lang": "en",
+  "merchant": null,
+  "durable": null,
+  "category": null,
+  "shop": null
+ },
+ "m0113": {
+  "type": "purchase",
+  "lang": "hinglish",
+  "merchant": "Sabzi",
+  "durable": false,
+  "category": null,
+  "shop": "grocery",
+  "amount": 254
+ },
+ "m0114": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Spotify",
+  "durable": false,
+  "category": null,
+  "shop": "online",
+  "amount": 119
+ },
+ "m0115": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Uber",
+  "durable": false,
+  "category": null,
+  "shop": "food",
+  "amount": 197
+ },
+ "m0116": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "DMart",
+  "durable": false,
+  "category": null,
+  "shop": "grocery",
+  "amount": 3113
+ },
+ "m0117": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Netflix",
+  "durable": false,
+  "category": null,
+  "shop": "online",
+  "amount": 649
+ },
+ "m0118": {
+  "type": "purchase",
+  "lang": "hi",
+  "merchant": "Zomato",
+  "durable": false,
+  "category": null,
+  "shop": "food",
+  "amount": 780
+ },
+ "m0119": {
+  "type": "subscription",
+  "lang": "en",
+  "merchant": "Airtel",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "amount": 299
+ },
+ "m0120": {
+  "type": "purchase",
+  "lang": "hinglish",
+  "merchant": "Sabzi",
+  "durable": false,
+  "category": null,
+  "shop": "grocery",
+  "amount": 287
+ },
+ "m0121": {
+  "type": "purchase",
+  "lang": "mr",
+  "merchant": "Shree Kirana",
+  "durable": false,
+  "category": null,
+  "shop": "grocery",
+  "amount": 553
+ },
+ "m0122": {
+  "type": "purchase",
+  "lang": "hi",
+  "merchant": "Zomato",
+  "durable": false,
+  "category": null,
+  "shop": "food",
+  "amount": 362
+ },
+ "m0123": {
+  "type": "bill",
+  "lang": "en",
+  "merchant": "MNGL",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "amount": 226
+ },
+ "m0124": {
+  "type": "purchase",
+  "lang": "hi",
+  "merchant": "Om Sai Electricals",
+  "durable": true,
+  "category": "ceiling_fan",
+  "shop": "hardware",
+  "amount": 1890
+ },
+ "m0125": {
+  "type": "emi",
+  "lang": "en",
+  "merchant": "Car loan",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "amount": 14250
+ },
+ "m0126": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Swiggy",
+  "durable": false,
+  "category": null,
+  "shop": "food",
+  "amount": 668
+ },
+ "m0127": {
+  "type": "purchase",
+  "lang": "ta",
+  "merchant": "Apollo Pharmacy",
+  "durable": false,
+  "category": null,
+  "shop": "pharmacy",
+  "amount": 422
+ },
+ "m0128": {
+  "type": "other",
+  "lang": "en",
+  "merchant": null,
+  "durable": null,
+  "category": null,
+  "shop": null
+ },
+ "m0129": {
+  "type": "bill",
+  "lang": "mr",
+  "merchant": "MSEDCL",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "amount": 1010,
+  "due": "2026-11-19"
+ },
+ "m0130": {
+  "type": "personal",
+  "lang": "en",
+  "merchant": null,
+  "durable": null,
+  "category": null,
+  "shop": null
+ },
+ "m0131": {
+  "type": "otp",
+  "lang": "en",
+  "merchant": null,
+  "durable": null,
+  "category": null,
+  "shop": null
+ },
+ "m0132": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Uber",
+  "durable": false,
+  "category": null,
+  "shop": "food",
+  "amount": 414
+ },
+ "m0133": {
+  "type": "purchase",
+  "lang": "hi",
+  "merchant": "Zomato",
+  "durable": false,
+  "category": null,
+  "shop": "food",
+  "amount": 591
+ },
+ "m0134": {
+  "type": "purchase",
+  "lang": "mr",
+  "merchant": "Shree Kirana",
+  "durable": false,
+  "category": null,
+  "shop": "grocery",
+  "amount": 664
+ },
+ "m0135": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Google One",
+  "durable": false,
+  "category": null,
+  "shop": "online",
+  "amount": 130
+ },
+ "m0136": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Swiggy",
+  "durable": false,
+  "category": null,
+  "shop": "food",
+  "amount": 622
+ },
+ "m0137": {
+  "type": "subscription",
+  "lang": "en",
+  "merchant": "Jio Fiber",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "amount": 399
+ },
+ "m0138": {
+  "type": "trial_started",
+  "lang": "en",
+  "merchant": "YouTube Music",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "amount": 119,
+  "ends": "2026-12-19"
+ },
+ "m0139": {
+  "type": "coupon",
+  "lang": "en",
+  "merchant": "Myntra",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "value": 1000,
+  "valid_till": "2026-12-24"
+ },
+ "m0140": {
+  "type": "renewal_notice",
+  "lang": "ta",
+  "merchant": "Kaveri General Insurance",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "amount": 9850,
+  "due": "2027-03-02"
+ },
+ "m0141": {
+  "type": "purchase",
+  "lang": "hinglish",
+  "merchant": "Sabzi",
+  "durable": false,
+  "category": null,
+  "shop": "grocery",
+  "amount": 257
+ },
+ "m0142": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Spotify",
+  "durable": false,
+  "category": null,
+  "shop": "online",
+  "amount": 119
+ },
+ "m0143": {
+  "type": "purchase",
+  "lang": "ta",
+  "merchant": "Apollo Pharmacy",
+  "durable": false,
+  "category": null,
+  "shop": "pharmacy",
+  "amount": 774
+ },
+ "m0144": {
+  "type": "otp",
+  "lang": "en",
+  "merchant": null,
+  "durable": null,
+  "category": null,
+  "shop": null
+ },
+ "m0145": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Uber",
+  "durable": false,
+  "category": null,
+  "shop": "food",
+  "amount": 216
+ },
+ "m0146": {
+  "type": "coupon",
+  "lang": "en",
+  "merchant": "BookMyShow",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "value": 200,
+  "valid_till": "2027-01-10"
+ },
+ "m0147": {
+  "type": "subscription",
+  "lang": "hi",
+  "merchant": "Netflix",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "amount": 649
+ },
+ "m0148": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Uber",
+  "durable": false,
+  "category": null,
+  "shop": "food",
+  "amount": 184
+ },
+ "m0149": {
+  "type": "subscription",
+  "lang": "en",
+  "merchant": "Airtel",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "amount": 299
+ },
+ "m0150": {
+  "type": "purchase",
+  "lang": "mr",
+  "merchant": "Annapurna Steel",
+  "durable": true,
+  "category": "pressure_cooker",
+  "shop": "kitchen",
+  "amount": 2150
+ },
+ "m0151": {
+  "type": "purchase",
+  "lang": "ta",
+  "merchant": "Apollo Pharmacy",
+  "durable": false,
+  "category": null,
+  "shop": "pharmacy",
+  "amount": 811
+ },
+ "m0152": {
+  "type": "bill",
+  "lang": "en",
+  "merchant": "MNGL",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "amount": 226
+ },
+ "m0153": {
+  "type": "coupon",
+  "lang": "en",
+  "merchant": "Uber",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "value": 50,
+  "valid_till": "2026-12-20"
+ },
+ "m0154": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Swiggy",
+  "durable": false,
+  "category": null,
+  "shop": "food",
+  "amount": 483
+ },
+ "m0155": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Uber",
+  "durable": false,
+  "category": null,
+  "shop": "food",
+  "amount": 328
+ },
+ "m0156": {
+  "type": "coupon",
+  "lang": "hi",
+  "merchant": "Apollo Pharmacy",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "value": 100,
+  "valid_till": "2027-01-15"
+ },
+ "m0157": {
+  "type": "giftcard_used",
+  "lang": "en",
+  "merchant": "Amazon",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "amount": 650,
+  "balance": 1350
+ },
+ "m0158": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Swiggy",
+  "durable": false,
+  "category": null,
+  "shop": "food",
+  "amount": 443
+ },
+ "m0159": {
+  "type": "emi",
+  "lang": "en",
+  "merchant": "Car loan",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "amount": 14250
+ },
+ "m0160": {
+  "type": "coupon",
+  "lang": "en",
+  "merchant": "Zomato",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "value": 100,
+  "valid_till": "2026-12-15"
+ },
+ "m0161": {
+  "type": "bill",
+  "lang": "mr",
+  "merchant": "MSEDCL",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "amount": 1240,
+  "due": "2026-12-19"
+ },
+ "m0162": {
+  "type": "other",
+  "lang": "en",
+  "merchant": null,
+  "durable": null,
+  "category": null,
+  "shop": null
+ },
+ "m0163": {
+  "type": "purchase",
+  "lang": "hinglish",
+  "merchant": "Sabzi",
+  "durable": false,
+  "category": null,
+  "shop": "grocery",
+  "amount": 121
+ },
+ "m0164": {
+  "type": "purchase",
+  "lang": "mr",
+  "merchant": "Shree Kirana",
+  "durable": false,
+  "category": null,
+  "shop": "grocery",
+  "amount": 382
+ },
+ "m0165": {
+  "type": "coupon",
+  "lang": "hi",
+  "merchant": "Swiggy",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "value": 150,
+  "valid_till": "2026-12-31"
+ },
+ "m0166": {
+  "type": "purchase",
+  "lang": "hinglish",
+  "merchant": "Sabzi",
+  "durable": false,
+  "category": null,
+  "shop": "grocery",
+  "amount": 279
+ },
+ "m0167": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Shree Hardware",
+  "durable": true,
+  "category": "electric_iron",
+  "shop": "hardware",
+  "amount": 1249
+ },
+ "m0168": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Swiggy",
+  "durable": false,
+  "category": null,
+  "shop": "food",
+  "amount": 401
+ },
+ "m0169": {
+  "type": "renewal_notice",
+  "lang": "hi",
+  "merchant": "Suraksha Health",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "amount": 14400,
+  "due": "2027-01-12"
+ },
+ "m0170": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Amazon",
+  "durable": true,
+  "category": "kettle",
+  "shop": "online",
+  "amount": 1199
+ },
+ "m0171": {
+  "type": "otp",
+  "lang": "en",
+  "merchant": null,
+  "durable": null,
+  "category": null,
+  "shop": null
+ },
+ "m0172": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Amazon",
+  "durable": true,
+  "category": "kettle",
+  "shop": "online",
+  "amount": 1199
+ },
+ "m0173": {
+  "type": "purchase",
+  "lang": "hi",
+  "merchant": "Zomato",
+  "durable": false,
+  "category": null,
+  "shop": "food",
+  "amount": 540
+ },
+ "m0174": {
+  "type": "order_shipped",
+  "lang": "en",
+  "merchant": "Amazon",
+  "durable": null,
+  "category": null,
+  "shop": null
+ },
+ "m0175": {
+  "type": "order_shipped",
+  "lang": "en",
+  "merchant": "Amazon",
+  "durable": null,
+  "category": null,
+  "shop": null
+ },
+ "m0176": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Google One",
+  "durable": false,
+  "category": null,
+  "shop": "online",
+  "amount": 130
+ },
+ "m0177": {
+  "type": "autopay_failed",
+  "lang": "hi",
+  "merchant": "Jio Fiber",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "amount": 399
+ },
+ "m0178": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "HP Petrol",
+  "durable": false,
+  "category": null,
+  "shop": "fuel",
+  "amount": 573
+ },
+ "m0179": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Spotify",
+  "durable": false,
+  "category": null,
+  "shop": "online",
+  "amount": 119
+ },
+ "m0180": {
+  "type": "purchase",
+  "lang": "hi",
+  "merchant": "Zomato",
+  "durable": false,
+  "category": null,
+  "shop": "food",
+  "amount": 434
+ },
+ "m0181": {
+  "type": "purchase",
+  "lang": "hinglish",
+  "merchant": "Sabzi",
+  "durable": false,
+  "category": null,
+  "shop": "grocery",
+  "amount": 241
+ },
+ "m0182": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "HP Petrol",
+  "durable": false,
+  "category": null,
+  "shop": "fuel",
+  "amount": 881
+ },
+ "m0183": {
+  "type": "otp",
+  "lang": "en",
+  "merchant": null,
+  "durable": null,
+  "category": null,
+  "shop": null
+ },
+ "m0184": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "Uber",
+  "durable": false,
+  "category": null,
+  "shop": "food",
+  "amount": 372
+ },
+ "m0185": {
+  "type": "subscription",
+  "lang": "en",
+  "merchant": "Netflix",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "amount": 699
+ },
+ "m0186": {
+  "type": "purchase",
+  "lang": "en",
+  "merchant": "DMart",
+  "durable": false,
+  "category": null,
+  "shop": "grocery",
+  "amount": 2873
+ },
+ "m0187": {
+  "type": "subscription",
+  "lang": "en",
+  "merchant": "Airtel",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "amount": 299
+ },
+ "m0188": {
+  "type": "bill",
+  "lang": "en",
+  "merchant": "MNGL",
+  "durable": null,
+  "category": null,
+  "shop": null,
+  "amount": 226
+ }
+}

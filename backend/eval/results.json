@@ -1,0 +1,346 @@
+{
+ "generated": "17 Dec 2026 09:33",
+ "rows": [
+  {
+   "job": "Filter on the phone (OTPs, personal chats)",
+   "metric": "dropped correctly / kept wrongly",
+   "n": 188,
+   "param2": "18/18 dropped, 0 wrongly dropped",
+   "bm25": null,
+   "note": "Deterministic rules, no model"
+  },
+  {
+   "job": "Message type (job 1)",
+   "metric": "accuracy %",
+   "n": 170,
+   "param2": 100.0,
+   "bm25": 92.9,
+   "detail": {
+    "en": "111/111",
+    "gu": "2/2",
+    "hinglish": "10/10",
+    "mr": "17/17",
+    "hi": "22/22",
+    "ta": "8/8"
+   }
+  },
+  {
+   "job": "Long-lasting item or everyday spending (jobs 2-3)",
+   "metric": "accuracy %",
+   "n": 97,
+   "param2": 95.9,
+   "bm25": null
+  },
+  {
+   "job": "One-tap question offers the right item (job 3)",
+   "metric": "right item among choices",
+   "n": 3,
+   "param2": "3/3",
+   "bm25": null
+  },
+  {
+   "job": "Product category from a few words (job 4)",
+   "metric": "top-1 % (top-3 %)",
+   "n": 52,
+   "param2": "100.0 (100.0)",
+   "bm25": 88.5
+  },
+  {
+   "job": "Items from invoice emails (jobs 4-5)",
+   "metric": "item found / right category",
+   "n": 10,
+   "param2": "10 found, 10 right category",
+   "bm25": null
+  },
+  {
+   "job": "Same merchant, however it's written (job 6)",
+   "metric": "adjusted Rand index",
+   "n": 160,
+   "param2": 0.975,
+   "bm25": null
+  },
+  {
+   "job": "Recurring payments found (S1)",
+   "metric": "found / expected (false finds)",
+   "n": 9,
+   "param2": "9/9 (0)",
+   "bm25": null
+  },
+  {
+   "job": "Same invoice saved twice (W11)",
+   "metric": "flagged / true",
+   "n": 1,
+   "param2": "1/1, 0 false",
+   "bm25": null
+  },
+  {
+   "job": "Coupons and gift cards (G1)",
+   "metric": "value+expiry right / shop right",
+   "n": 8,
+   "param2": "8/8 · 8/8",
+   "bm25": null
+  },
+  {
+   "job": "Search, held-out questions (never used for tuning)",
+   "metric": "right answer first % / in top 5 %",
+   "n": 63,
+   "param2": "100.0 / 100.0",
+   "bm25": "11.1 / 15.9",
+   "mrr": 1.0
+  },
+  {
+   "job": "Search in any language (job 13), development questions",
+   "metric": "right answer first % / in top 5 %",
+   "n": 62,
+   "param2": "100.0 / 100.0",
+   "bm25": "22.6 / 40.3",
+   "mrr": 1.0
+  },
+  {
+   "job": "Search across languages (held-out, question and document in different languages)",
+   "metric": "right answer first %",
+   "n": 56,
+   "param2": 100.0,
+   "bm25": 5.4
+  },
+  {
+   "job": "Problem to manual section (job 10), development questions",
+   "metric": "top-1 % (top-3 %)",
+   "n": 32,
+   "param2": "96.9 (100.0)",
+   "bm25": 46.9
+  },
+  {
+   "job": "Rule sentence to automation (job 12), development questions",
+   "metric": "right rule % / right rule and numbers %",
+   "n": 16,
+   "param2": "100.0 / 100.0",
+   "bm25": 87.5
+  },
+  {
+   "job": "Automations fire on the right day",
+   "metric": "stories that fired",
+   "n": 13,
+   "param2": "13/13",
+   "bm25": null,
+   "note": ""
+  },
+  {
+   "job": "Money maths (plain code)",
+   "metric": "monthly total ₹18,312 expected",
+   "n": 1,
+   "param2": "₹18,312",
+   "bm25": null
+  },
+  {
+   "job": "Search speed (cached embeddings)",
+   "metric": "median / 95th percentile ms",
+   "n": 125,
+   "param2": "2 / 4",
+   "bm25": null
+  }
+ ],
+ "note": "Synthetic data for one fictional family (188 messages). Search was tuned only on the development questions; the 63 held-out questions in 9 languages plus Hinglish (eval/holdout.py, frozen before tuning, SHA-256 in eval/holdout.sha256) were never used to tune. Message-type and merchant numbers are optimistic because their example texts were written on this data. BM25 keyword search is shown only as a comparison.",
+ "seconds": 2.1,
+ "search": {
+  "by_lang": {
+   "bn": {
+    "param2": 100.0,
+    "bm25": 0.0,
+    "n": 8
+   },
+   "en": {
+    "param2": 100.0,
+    "bm25": 42.9,
+    "n": 7
+   },
+   "gu": {
+    "param2": 100.0,
+    "bm25": 0.0,
+    "n": 4
+   },
+   "hi": {
+    "param2": 100.0,
+    "bm25": 16.7,
+    "n": 6
+   },
+   "hinglish": {
+    "param2": 100.0,
+    "bm25": 60.0,
+    "n": 5
+   },
+   "kn": {
+    "param2": 100.0,
+    "bm25": 0.0,
+    "n": 8
+   },
+   "mr": {
+    "param2": 100.0,
+    "bm25": 0.0,
+    "n": 4
+   },
+   "ta": {
+    "param2": 100.0,
+    "bm25": 0.0,
+    "n": 5
+   },
+   "te": {
+    "param2": 100.0,
+    "bm25": 0.0,
+    "n": 8
+   },
+   "ur": {
+    "param2": 100.0,
+    "bm25": 0.0,
+    "n": 8
+   }
+  },
+  "pairs": {
+   "bn→en": {
+    "param2": 100.0,
+    "bm25": 0.0,
+    "n": 5
+   },
+   "bn→gu": {
+    "param2": 100.0,
+    "bm25": 0.0,
+    "n": 1
+   },
+   "bn→mr": {
+    "param2": 100.0,
+    "bm25": 0.0,
+    "n": 1
+   },
+   "bn→ta": {
+    "param2": 100.0,
+    "bm25": 0.0,
+    "n": 1
+   },
+   "en→en": {
+    "param2": 100.0,
+    "bm25": 50.0,
+    "n": 6
+   },
+   "en→ta": {
+    "param2": 100.0,
+    "bm25": 0.0,
+    "n": 1
+   },
+   "gu→en": {
+    "param2": 100.0,
+    "bm25": 0.0,
+    "n": 3
+   },
+   "gu→ta": {
+    "param2": 100.0,
+    "bm25": 0.0,
+    "n": 1
+   },
+   "hinglish→en": {
+    "param2": 100.0,
+    "bm25": 100.0,
+    "n": 3
+   },
+   "hinglish→gu": {
+    "param2": 100.0,
+    "bm25": 0.0,
+    "n": 1
+   },
+   "hinglish→mr": {
+    "param2": 100.0,
+    "bm25": 0.0,
+    "n": 1
+   },
+   "hi→en": {
+    "param2": 100.0,
+    "bm25": 0.0,
+    "n": 4
+   },
+   "hi→gu": {
+    "param2": 100.0,
+    "bm25": 0.0,
+    "n": 1
+   },
+   "hi→hi": {
+    "param2": 100.0,
+    "bm25": 100.0,
+    "n": 1
+   },
+   "kn→en": {
+    "param2": 100.0,
+    "bm25": 0.0,
+    "n": 6
+   },
+   "kn→hi": {
+    "param2": 100.0,
+    "bm25": 0.0,
+    "n": 1
+   },
+   "kn→mr": {
+    "param2": 100.0,
+    "bm25": 0.0,
+    "n": 1
+   },
+   "mr→en": {
+    "param2": 100.0,
+    "bm25": 0.0,
+    "n": 3
+   },
+   "mr→hi": {
+    "param2": 100.0,
+    "bm25": 0.0,
+    "n": 1
+   },
+   "ta→en": {
+    "param2": 100.0,
+    "bm25": 0.0,
+    "n": 4
+   },
+   "ta→mr": {
+    "param2": 100.0,
+    "bm25": 0.0,
+    "n": 1
+   },
+   "te→en": {
+    "param2": 100.0,
+    "bm25": 0.0,
+    "n": 5
+   },
+   "te→gu": {
+    "param2": 100.0,
+    "bm25": 0.0,
+    "n": 1
+   },
+   "te→mr": {
+    "param2": 100.0,
+    "bm25": 0.0,
+    "n": 1
+   },
+   "te→ta": {
+    "param2": 100.0,
+    "bm25": 0.0,
+    "n": 1
+   },
+   "ur→en": {
+    "param2": 100.0,
+    "bm25": 0.0,
+    "n": 5
+   },
+   "ur→gu": {
+    "param2": 100.0,
+    "bm25": 0.0,
+    "n": 1
+   },
+   "ur→mr": {
+    "param2": 100.0,
+    "bm25": 0.0,
+    "n": 1
+   },
+   "ur→ta": {
+    "param2": 100.0,
+    "bm25": 0.0,
+    "n": 1
+   }
+  }
+ }
+}
