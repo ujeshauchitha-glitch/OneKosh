@@ -82,7 +82,7 @@ fun VaultScreen(nav: NavHostController) {
             d.getJSONArray("duplicates").objs().forEach { dup ->
                 pad("dup" + dup.getString("id")) {
                     PCard(color = K.indigo) {
-                        Text("Possible duplicate", style = T_kick.copy(color = Color(0xFFF2C46B)))
+                        Text("Possible duplicate", style = T_kick.copy(color = K.sun))
                         Text("The same invoice is saved twice", style = T_title.copy(color = K.cream))
                         Text("${dup.getString("evidence")} · similarity ${dup.getDouble("score")}", style = T_small.copy(color = K.cream.copy(alpha = .85f)))
                         Btn("See the copy", small = true, gold = true) { Store.sheet = Sheet.Message(dup.getString("id")) }
@@ -126,7 +126,7 @@ fun SearchScreen(nav: NavHostController, query: String) {
                 Column(Modifier.padding(PAD), verticalArrangement = Arrangement.spacedBy(12.dp)) {
                     when {
                         busy -> Text("Asking Param 2…", style = T_small)
-                        err != null -> { PCard(color = Color(0xFFFFF1EA)) { Text(err, style = T_body) }; Examples("search") { q = it; asked = it } }
+                        err != null -> { PCard(color = K.warn) { Text(err, style = T_body) }; Examples("search") { q = it; asked = it } }
                         d != null -> SearchResults(d, nav)
                     }
                 }
@@ -212,7 +212,7 @@ fun RepairScreen(nav: NavHostController, itemId: String, preset: String) {
                 Btn(if (r.busy) "Asking Param 2…" else "Find the fix", Modifier.fillMaxWidth(), enabled = !r.busy) { go() }
             }
         }
-        r.err?.let { e -> pad("err") { Column(verticalArrangement = Arrangement.spacedBy(10.dp)) { PCard(color = Color(0xFFFFF1EA)) { Text(e, style = T_body) }; Examples("repair") { p = it; go() } } } }
+        r.err?.let { e -> pad("err") { Column(verticalArrangement = Arrangement.spacedBy(10.dp)) { PCard(color = K.warn) { Text(e, style = T_body) }; Examples("repair") { p = it; go() } } } }
         r.data?.let { d ->
             d.getJSONArray("sections").objs().forEachIndexed { i, s ->
                 pad("sec$i") {
@@ -278,7 +278,7 @@ fun AutomationsScreen(nav: NavHostController) {
                     parsed.err?.let { Text(it, style = T_small); Examples("rules") { ex -> sentence = ex; parsed.run { JSONObject(Api.post("/api/rules/parse", JSONObject().put("sentence", ex))) } } }
                     parsed.data?.let { p ->
                         PCard(color = K.indigo) {
-                            Text("Here's the rule I made · match ${p.getDouble("score")}", style = T_kick.copy(color = Color(0xFFF2C46B)))
+                            Text("Here's the rule I made · match ${p.getDouble("score")}", style = T_kick.copy(color = K.sun))
                             Text(p.getString("label"), style = T_title.copy(color = K.cream))
                             if (!p.getBoolean("confident")) Text("Not sure about this one. Check it before saving.", style = T_small.copy(color = K.cream))
                             Btn("Confirm", small = true, gold = true) {
@@ -369,7 +369,7 @@ fun AddScreen(nav: NavHostController) {
                             if (!d.isNull("dropped")) PCard { Text("Kept on the phone and not processed: ${if (d.getString("dropped") == "otp") "looks like an OTP" else "not from a registered business sender"}.", style = T_small) }
                             else d.optJSONObject("message")?.let { m ->
                                 PCard(color = K.indigo) {
-                                    Text("Param 2 read it as", style = T_kick.copy(color = Color(0xFFF2C46B)))
+                                    Text("Param 2 read it as", style = T_kick.copy(color = K.sun))
                                     Text("${TYPE_LABEL[m.getString("type")]} · ${inr(m.optDouble("amount"))} · ${m.optString("merchant")}", style = T_title.copy(color = K.cream))
                                     Text("similarity ${m.getDouble("type_score")} · masked: ${m.getString("text").take(120)}", style = T_small.copy(color = K.cream.copy(alpha = .85f)))
                                 }

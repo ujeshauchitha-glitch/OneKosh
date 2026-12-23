@@ -84,7 +84,7 @@ fun AddItemScreen(nav: NavHostController, catId: String, typed: String) {
                 PCard {
                     Text("3 · Price and shop", style = T_kick)
                     Field(price, { v -> price = v.filter { it.isDigit() || it == '.' || it == ',' }.take(10) }, "Price paid in ₹ (optional)", number = true)
-                    if (!priceOk) Text("Please type the price as a number, e.g. 2499.", style = T_small.copy(color = K.red))
+                    if (!priceOk) Text("Please type the price as a number, e.g. 2499.", style = T_small.copy(color = K.accent))
                     Field(shop, { shop = it.take(60) }, "Where did you buy it? (optional)")
                     FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                         SHOPS.forEach { s -> Chip(s, shop == s) { shop = if (shop == s) "" else s } }
@@ -103,7 +103,7 @@ fun AddItemScreen(nav: NavHostController, catId: String, typed: String) {
                             months == 0 -> "No warranty. OneKosh will still keep the bill and care reminders."
                             left >= 0 -> "Warranty ends ${dLong(ends.toString())} · $left days left"
                             else -> "Warranty ended on ${dLong(ends.toString())}"
-                        }, style = T_title.copy(color = if (months > 0 && left in 0..30) K.red else K.ink),
+                        }, style = T_title.copy(color = if (months > 0 && left in 0..30) K.accent else K.ink),
                     )
                     Field(serial, { serial = it.take(40) }, "Serial number (optional, on the sticker)")
                 }
@@ -136,14 +136,14 @@ fun AddItemScreen(nav: NavHostController, catId: String, typed: String) {
                     !Instant.ofEpochMilli(utcTimeMillis).atZone(ZoneOffset.UTC).toLocalDate().isAfter(today)
                 override fun isSelectableYear(year: Int) = year <= today.year
             })
-        val colors = DatePickerDefaults.colors(containerColor = K.card, selectedDayContainerColor = K.red, todayDateBorderColor = K.red,
-            todayContentColor = K.red, selectedYearContainerColor = K.red)
+        val colors = DatePickerDefaults.colors(containerColor = K.card, selectedDayContainerColor = K.red, todayDateBorderColor = K.accent,
+            todayContentColor = K.accent, selectedYearContainerColor = K.red)
         DatePickerDialog(onDismissRequest = { picking = false }, colors = colors,
             confirmButton = {
                 TextButton({
                     ds.selectedDateMillis?.let { bought = Instant.ofEpochMilli(it).atZone(ZoneOffset.UTC).toLocalDate().toString() }
                     picking = false
-                }) { Text("OK", style = T_title.copy(color = K.red)) }
+                }) { Text("OK", style = T_title.copy(color = K.accent)) }
             },
             dismissButton = { TextButton({ picking = false }) { Text("Cancel", style = T_body.copy(color = K.muted)) } }) {
             DatePicker(ds, colors = colors)

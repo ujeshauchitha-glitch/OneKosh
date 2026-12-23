@@ -42,8 +42,8 @@ object Store {
     var navTo by mutableStateOf<String?>(null)
 
     fun init(ctx: Context) {
-        app = ctx.applicationContext; Api.init(app); today = Api.today; name = Api.name; textScale = Api.textScale; lang = Api.lang; Lock.init()
-        scope.launch(Dispatchers.Default) { Art.preload(app) }
+        app = ctx.applicationContext; Api.init(app); today = Api.today; name = Api.name; textScale = Api.textScale; lang = Api.lang; Lock.init(); Theme.init(ctx)
+        scope.launch { Art.load(Theme.dark); Art.keepOnly(Theme.dark) }
         refresh()
     }
 

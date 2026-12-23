@@ -31,6 +31,10 @@ object Api {
     var textScale: Float
         get() = prefs.getFloat("text_scale", 1.0f)
         set(v) { prefs.edit().putFloat("text_scale", v).apply() }
+    /** "light", "dark" or "system" (follow the phone). */
+    var theme: String
+        get() = prefs.getString("theme", "system")!!
+        set(v) { prefs.edit().putString("theme", v).apply() }
     /** The key that pairs this phone with the OneKosh server, so other devices on the Wi-Fi can't use it. */
     private val token: String by lazy { runCatching { appCtx.assets.open("pairing.txt").bufferedReader().use { it.readText().trim() } }.getOrDefault("") }
     private lateinit var appCtx: Context

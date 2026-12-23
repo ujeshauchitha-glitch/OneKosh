@@ -14,9 +14,7 @@ import androidx.compose.foundation.interaction.collectIsPressedAsState
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
-import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
@@ -48,23 +46,7 @@ import java.time.LocalDate
 import java.time.format.DateTimeFormatter
 import java.util.Locale
 
-// ------------------------------------------------------------------ palette
-object K {
-    val paper = Color(0xFFFBEACB); val card = Color(0xFFFFF8EA); val ink = Color(0xFF2A211C); val muted = Color(0xFF6B5E52)
-    val red = Color(0xFF8E2A2B); val red2 = Color(0xFFB4453A); val maroon = Color(0xFF7A150B); val gold = Color(0xFFE2A43A)
-    val gold2 = Color(0xFFA87B2D); val line = Color(0xFFE3BE84); val green = Color(0xFF2F5D50); val indigo = Color(0xFF24386B)
-    val cream = Color(0xFFFFF8EA); val navText = Color(0xFFF6E3BC); val navOn = Color(0xFFF6C84E)
-}
 val Serif = FontFamily(Font(R.font.tiro_devanagari))
-
-@Composable
-fun OneKoshTheme(content: @Composable () -> Unit) {
-    MaterialTheme(
-        colorScheme = lightColorScheme(primary = K.red, onPrimary = K.cream, background = K.paper, surface = K.card, onSurface = K.ink,
-            secondary = K.gold, surfaceVariant = K.card, outline = K.line),
-        content = content,
-    )
-}
 
 // ------------------------------------------------------------------ formatting
 private val inrFmt = NumberFormat.getNumberInstance(Locale.forLanguageTag("en-IN")).apply { maximumFractionDigits = 0 }
@@ -105,9 +87,7 @@ val CAT_ICON = mapOf("washing_machine" to "washer", "laptop" to "laptop", "refri
     "electric_iron" to "bolt", "mixer_grinder" to "bolt", "scooter" to "car")
 val SERVICE_ICON = mapOf("internet" to "wifi", "electricity" to "bolt", "music" to "music", "video" to "play", "mobile" to "phone", "gas" to "flame",
     "loan" to "car", "insurance" to "shield", "cloud" to "cloud")
-private val TINTS = listOf(Color(0xFFE4E8F2) to Color(0xFF24386B), Color(0xFFF5E6C8) to Color(0xFF7A5418),
-    Color(0xFFDDE8E2) to Color(0xFF2F5D50), Color(0xFFF4DEDA) to Color(0xFF8E2A2B))
-fun tint(s: String) = TINTS[s.sumOf { it.code } % TINTS.size]
+fun tint(s: String) = K.bubbles[s.sumOf { it.code } % K.bubbles.size]
 
 // ------------------------------------------------------------------ press feedback: a quick spring scale, used on every tappable card
 @Composable
@@ -128,12 +108,6 @@ fun Modifier.softPress(onClick: () -> Unit): Modifier {
 }
 
 // ------------------------------------------------------------------ building blocks
-val T_body = TextStyle(fontSize = 14.sp, color = K.ink, lineHeight = 20.sp)
-val T_small = TextStyle(fontSize = 12.5.sp, color = Color(0xFF5E5146), lineHeight = 17.5.sp)
-val T_title = TextStyle(fontSize = 15.sp, fontWeight = FontWeight.SemiBold, color = K.ink, lineHeight = 20.5.sp)
-val T_kick = TextStyle(fontSize = 12.5.sp, fontWeight = FontWeight.SemiBold, color = Color(0xFF9A2E1E))
-val T_h2 = TextStyle(fontFamily = Serif, fontSize = 20.sp, color = K.red, lineHeight = 25.sp)
-
 /** The ornate card: red border, inner gold line, corner dots. */
 @Composable
 fun OCard(modifier: Modifier = Modifier, onClick: (() -> Unit)? = null, content: @Composable ColumnScope.() -> Unit) {
@@ -146,7 +120,7 @@ fun OCard(modifier: Modifier = Modifier, onClick: (() -> Unit)? = null, content:
             .background(K.card)
             .border(1.5.dp, K.red2, shape)
             .padding(3.dp)
-            .border(1.dp, K.line, RoundedCornerShape(13.dp))
+            .border(1.dp, K.innerLine, RoundedCornerShape(13.dp))
     ) {
         Canvas(Modifier.matchParentSize()) {
             val r = 2.5.dp.toPx(); val o = 5.dp.toPx()
@@ -170,9 +144,7 @@ fun PCard(modifier: Modifier = Modifier, color: Color = K.card, onClick: (() -> 
 @Composable
 fun Pill(text: String, kind: String = "grey") {
     val (bg, fg) = when (kind) {
-        "red" -> Color(0xFFF6DCD5) to Color(0xFF8E2A1E); "gold" -> Color(0xFFF5E6C8) to Color(0xFF5E4012)
-        "green" -> Color(0xFFDDE8E2) to Color(0xFF1F4036); "indigo" -> Color(0xFFE4E8F2) to Color(0xFF1C2C55)
-        else -> Color(0xFFECE6DA) to Color(0xFF5A4E44)
+        "red" -> K.pillRed; "gold" -> K.pillGold; "green" -> K.pillGreen; "indigo" -> K.pillIndigo; else -> K.pillGrey
     }
     Text(text, Modifier.clip(RoundedCornerShape(12.dp)).background(bg).padding(horizontal = 10.dp, vertical = 3.dp),
         style = TextStyle(fontSize = 12.sp, fontWeight = FontWeight.SemiBold, color = fg), maxLines = 1)
@@ -190,8 +162,8 @@ fun DaysPill(d: Int) = when {
 fun Btn(text: String, modifier: Modifier = Modifier, ghost: Boolean = false, gold: Boolean = false, small: Boolean = false,
         enabled: Boolean = true, iconName: String? = null, onClick: () -> Unit) {
     val shape = RoundedCornerShape(if (small) 11.dp else 13.dp)
-    val bg = when { ghost -> Color.Transparent; gold -> Color(0xFFF2C46B); else -> K.red }
-    val fg = if (ghost || gold) K.ink else K.cream
+    val bg = when { ghost -> Color.Transparent; gold -> K.sun; else -> K.red }
+    val fg = when { ghost -> K.ink; gold -> K.onSun; else -> K.cream }
     Row(
         modifier.heightIn(min = if (small) 40.dp else 48.dp).clip(shape).background(if (enabled) bg else bg.copy(alpha = .5f))
             .then(if (ghost) Modifier.border(1.dp, K.line, shape) else Modifier)
@@ -234,7 +206,7 @@ fun KolamDivider() {
             drawCircle(K.gold2, 1.3.dp.toPx(), androidx.compose.ui.geometry.Offset(x + 3 * w / 4, h / 2))
             x += w
         }
-        drawPath(p, Color(0xFFC9A866), style = androidx.compose.ui.graphics.drawscope.Stroke(1.dp.toPx()))
+        drawPath(p, K.kolam, style = androidx.compose.ui.graphics.drawscope.Stroke(1.dp.toPx()))
     }
 }
 
@@ -271,15 +243,16 @@ fun Dashed() = Box(Modifier.fillMaxWidth().padding(horizontal = 14.dp).height(1.
 fun TabHero(res: Int, hindi: String, title: String, onBack: (() -> Unit)? = null, search: Boolean = true, onDate: () -> Unit) {
     BoxWithConstraints(Modifier.fillMaxWidth()) {
         val w = maxWidth
-        val h = w * (780f / 1170f)
+        val at = Art.layout(res)
+        val h = w * at.ratio
         Image(Art.painter(res), null, Modifier.fillMaxWidth().height(h), contentScale = ContentScale.FillWidth)
-        Row(Modifier.padding(start = w * .09f, top = h * .031f).width(w * .82f).height(h * .123f),
+        Row(Modifier.padding(start = w * .09f, top = h * at.titleTop).width(w * .82f).height(h * at.titleHeight),
             horizontalArrangement = Arrangement.Center, verticalAlignment = Alignment.CenterVertically) {
             if (hindi.isNotBlank()) {
-                Text("$hindi ", style = T_h2.copy(fontSize = fixedSp(21f)), maxLines = 1)
+                Text("$hindi ", style = T_h2.copy(fontSize = fixedSp(21f), color = K.heroTitle), maxLines = 1)
                 Text("✦ ", color = K.gold2, fontSize = fixedSp(14.5f))
             }
-            Text(title, style = T_h2.copy(fontSize = fixedSp(21f)), maxLines = 1, overflow = TextOverflow.Ellipsis)
+            Text(title, style = T_h2.copy(fontSize = fixedSp(21f), color = K.heroTitle), maxLines = 1, overflow = TextOverflow.Ellipsis)
         }
         if (onBack != null) Box(Modifier.padding(10.dp).size(36.dp).clip(CircleShape).background(K.card.copy(alpha = .94f))
             .border(1.dp, K.line, CircleShape).press(onBack), contentAlignment = Alignment.Center) { Ic("back", 18.dp) }
@@ -292,10 +265,10 @@ fun TabHero(res: Int, hindi: String, title: String, onBack: (() -> Unit)? = null
 
 @Composable
 fun DateChip(modifier: Modifier, onClick: () -> Unit) {
-    Row(modifier.height(30.dp).clip(RoundedCornerShape(15.dp)).background(K.card.copy(alpha = .94f)).border(1.dp, K.gold, RoundedCornerShape(15.dp))
+    Row(modifier.height(30.dp).clip(RoundedCornerShape(15.dp)).background(K.chip).border(1.dp, K.gold, RoundedCornerShape(15.dp))
         .press(onClick).padding(horizontal = 10.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(5.dp)) {
-        Ic("cal", 14.dp, K.red, 2f)
-        Text(dShort(Api.today), style = TextStyle(fontSize = 12.sp, fontWeight = FontWeight.SemiBold, color = K.red))
+        Ic("cal", 14.dp, K.chipIcon, 2f)
+        Text(dShort(Api.today), style = TextStyle(fontSize = 12.sp, fontWeight = FontWeight.SemiBold, color = K.chipText))
     }
 }
 

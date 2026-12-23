@@ -99,9 +99,9 @@ fun ClaimScreen(nav: NavHostController, id: String) {
         // ---------------------------------------------------------- status
         pad("status") {
             val (bg, fg, title) = when {
-                !inWarranty -> Triple(Color(0xFFF3E7E4), Color(0xFF8E2A1E), "Warranty ended on ${dLong(item.warrantyEnds)}")
-                item.daysLeft <= 7 -> Triple(Color(0xFFFFF1EA), Color(0xFFB23A25), "Under warranty · only ${item.daysLeft} day${if (item.daysLeft == 1) "" else "s"} left")
-                else -> Triple(Color(0xFFE6F0EA), K.green, "Under warranty until ${dLong(item.warrantyEnds)}")
+                !inWarranty -> Triple(K.claimEnded.first, K.claimEnded.second, "Warranty ended on ${dLong(item.warrantyEnds)}")
+                item.daysLeft <= 7 -> Triple(K.claimSoon.first, K.claimSoon.second, "Under warranty · only ${item.daysLeft} day${if (item.daysLeft == 1) "" else "s"} left")
+                else -> Triple(K.claimOk.first, K.claimOk.second, "Under warranty until ${dLong(item.warrantyEnds)}")
             }
             Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)).background(bg).border(1.5.dp, fg.copy(alpha = .5f), RoundedCornerShape(16.dp)).padding(16.dp),
                 verticalArrangement = Arrangement.spacedBy(4.dp)) {
@@ -125,7 +125,7 @@ fun ClaimScreen(nav: NavHostController, id: String) {
                     }
                 }
                 Field(problem, { problem = it }, "Or describe it in any language", minLines = 2)
-                Text("Not sure? Try a quick fix first", Modifier.padding(top = 4.dp).press { nav.open("repair/${item.id}") }, style = T_small.copy(color = K.red, fontWeight = FontWeight.SemiBold))
+                Text("Not sure? Try a quick fix first", Modifier.padding(top = 4.dp).press { nav.open("repair/${item.id}") }, style = T_small.copy(color = K.accent, fontWeight = FontWeight.SemiBold))
             }
         }
 
@@ -148,7 +148,7 @@ fun ClaimScreen(nav: NavHostController, id: String) {
         pad("pack") {
             OCard {
                 Text("3 · Your claim pack", style = T_kick)
-                Text(letter, Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp)).background(Color.White.copy(alpha = .6f)).padding(12.dp).animateContentSize(),
+                Text(letter, Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp)).background(K.inset).padding(12.dp).animateContentSize(),
                     style = T_body.copy(fontSize = 13.5.sp, lineHeight = 19.sp))
                 if (proof != null) Row2("Proof of purchase", "${proof.subject ?: TYPE_LABEL[proof.type]} · ${dLong(proof.ts)} · tap to view",
                     lead = { IconBubble("box", "gold", 36.dp) }) { Store.sheet = Sheet.Message(proof.id) }
@@ -235,22 +235,22 @@ private fun share(ctx: Context, subject: String, text: String) {
     ctx.startActivity(Intent.createChooser(send, "Send the claim pack"))
 }
 
-/** Large, plain proof screen to hold up at the shop counter. */
+/** Large, plain proof screen to hold up at the shop counter: always dark text on white, whatever the theme. */
 @Composable
 private fun CounterView(i: Item, orderNo: String?, serial: String, inWarranty: Boolean, proof: Msg?, onClose: () -> Unit) {
     Dialog(onClose, DialogProperties(usePlatformDefaultWidth = false)) {
         Column(Modifier.fillMaxSize().background(Color.White).verticalScroll(rememberScrollState()).systemBarsPadding().padding(24.dp),
             verticalArrangement = Arrangement.spacedBy(14.dp)) {
             Text(if (inWarranty) "UNDER WARRANTY" else "WARRANTY ENDED", Modifier.clip(RoundedCornerShape(10.dp))
-                .background(if (inWarranty) K.green else Color(0xFF8E2A1E)).padding(horizontal = 14.dp, vertical = 8.dp),
+                .background(if (inWarranty) LightPalette.green else Color(0xFF8E2A1E)).padding(horizontal = 14.dp, vertical = 8.dp),
                 style = TextStyle(fontSize = 17.sp, fontWeight = FontWeight.Bold, color = Color.White, letterSpacing = 1.sp))
-            Text(i.name, style = TextStyle(fontSize = 22.sp, fontWeight = FontWeight.Bold, color = K.ink, lineHeight = 32.sp))
+            Text(i.name, style = TextStyle(fontSize = 22.sp, fontWeight = FontWeight.Bold, color = LightPalette.ink, lineHeight = 32.sp))
             listOf("Bought on" to dLong(i.bought), "From" to i.store, "Price" to inr(i.price), "Invoice / order no." to (orderNo ?: "—"),
                 "Serial no." to serial.ifBlank { "—" }, "Warranty valid until" to dLong(i.warrantyEnds), "Owner" to Store.name.ifBlank { "—" })
                 .forEach { (k, v) ->
-                    Column { Text(k, style = TextStyle(fontSize = 14.sp, color = K.muted)); Text(v, style = TextStyle(fontSize = 20.sp, fontWeight = FontWeight.SemiBold, color = K.ink)) }
+                    Column { Text(k, style = TextStyle(fontSize = 14.sp, color = LightPalette.muted)); Text(v, style = TextStyle(fontSize = 20.sp, fontWeight = FontWeight.SemiBold, color = LightPalette.ink)) }
                 }
-            proof?.let { Text("Proof: ${it.subject ?: "invoice"} · ${dLong(it.ts)}", style = TextStyle(fontSize = 14.5.sp, color = K.muted)) }
+            proof?.let { Text("Proof: ${it.subject ?: "invoice"} · ${dLong(it.ts)}", style = TextStyle(fontSize = 14.5.sp, color = LightPalette.muted)) }
             Btn("Close", Modifier.fillMaxWidth()) { onClose() }
         }
     }

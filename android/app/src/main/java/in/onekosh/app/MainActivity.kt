@@ -30,6 +30,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
@@ -58,15 +59,22 @@ val TABS = listOf("home", "assets", "add", "payments", "vault")
 
 class MainActivity : androidx.fragment.app.FragmentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
-        enableEdgeToEdge(statusBarStyle = SystemBarStyle.light(0xFFFBEACB.toInt(), 0xFFFBEACB.toInt()),
-            navigationBarStyle = SystemBarStyle.dark(0xFF7A150B.toInt()))
         super.onCreate(savedInstanceState)
         Store.init(this)
+        paintSystemBars()
         setContent { OneKoshTheme { App() } }
     }
 
     override fun onStart() { super.onStart(); Lock.onShown() }
     override fun onStop() { super.onStop(); Lock.onHidden() }
+}
+
+/** Clock, battery and navigation icons that stay readable on the current theme, and a matching colour behind the app. */
+private fun ComponentActivity.paintSystemBars() {
+    val paper = K.paper.toArgb()
+    enableEdgeToEdge(statusBarStyle = if (Theme.dark) SystemBarStyle.dark(paper) else SystemBarStyle.light(paper, paper),
+        navigationBarStyle = SystemBarStyle.dark(K.bar.toArgb()))
+    window.setBackgroundDrawable(android.graphics.drawable.ColorDrawable(paper))
 }
 
 @Composable
@@ -84,6 +92,7 @@ fun App() {
         if (secure) activity.window.addFlags(android.view.WindowManager.LayoutParams.FLAG_SECURE)
         else activity.window.clearFlags(android.view.WindowManager.LayoutParams.FLAG_SECURE)
     }
+    LaunchedEffect(Theme.dark) { activity.paintSystemBars() }
     val base = androidx.compose.ui.platform.LocalDensity.current
     CompositionLocalProvider(androidx.compose.ui.platform.LocalDensity provides androidx.compose.ui.unit.Density(base.density, base.fontScale.coerceIn(0.85f, 1.1f) * Store.textScale)) {
     Box(Modifier.fillMaxSize().background(K.paper).semantics { testTagsAsResourceId = true }) {
@@ -152,8 +161,8 @@ fun BottomBar(active: String, modifier: Modifier, go: (String) -> Unit) {
         val bandTop = artH * .64f              // where the plain maroon starts
         val rowTop = bandTop + 4.dp
         val rowH = 54.dp
-        Box(Modifier.padding(top = bandTop).fillMaxWidth().background(K.maroon).navigationBarsPadding().height(rowTop - bandTop + rowH + 8.dp))
-        Image(Art.painter(R.drawable.nav_bar), null, Modifier.fillMaxWidth().height(artH), contentScale = ContentScale.FillBounds)
+        Box(Modifier.padding(top = bandTop).fillMaxWidth().background(K.bar).navigationBarsPadding().height(rowTop - bandTop + rowH + 8.dp))
+        Image(Art.painter(R.drawable.nav_bar), null, Modifier.fillMaxWidth().height(if (Theme.dark) w * (228f / 1170f) else artH), contentScale = ContentScale.FillBounds)
         // one row, one baseline: every tab is an icon over a label; Add's icon is the medallion above
         Row(Modifier.padding(top = rowTop).fillMaxWidth().height(rowH), verticalAlignment = Alignment.CenterVertically) {
             listOf("home" to "Home", "assets" to "My things", "add" to "Add", "payments" to "Payments", "vault" to "Documents").forEach { (k, label) ->
@@ -260,7 +269,7 @@ fun DateSheet() {
     Text("Demo date", style = T_kick)
     Text(dLong(d.toString()), style = T_h2.copy(fontSize = 22.sp))
     Slider(days, { days = Math.round(it).toFloat() }, valueRange = 0f..52f, steps = 51,
-        colors = SliderDefaults.colors(thumbColor = K.red, activeTrackColor = K.red, inactiveTrackColor = K.line))
+        colors = SliderDefaults.colors(thumbColor = K.accent, activeTrackColor = K.accent, inactiveTrackColor = K.line))
     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) { Text("10 Dec 2026", style = T_small); Text("31 Jan 2027", style = T_small) }
     Text("Move \"today\" and watch automations fire: return windows, trials, price rises, failed autopays, renewals.", style = T_small)
     Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
@@ -287,6 +296,11 @@ fun ProfileSheet() {
         I18n.LANGS.forEach { (code, label) -> Chip(label, Store.lang == code) { Store.lang = code; Api.lang = code } }
     }
     Text("Search understands every Indian language whatever you choose here.", style = T_small)
+    Text("Appearance", style = T_kick)
+    @OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
+    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        Theme.CHOICES.forEach { (code, label) -> Chip(label, Theme.choice == code) { Theme.choose(code) } }
+    }
     Text("Text size", style = T_kick)
     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
         listOf(1.0f to "Normal", 1.1f to "Large", 1.2f to "Extra large").forEach { (v, l) ->

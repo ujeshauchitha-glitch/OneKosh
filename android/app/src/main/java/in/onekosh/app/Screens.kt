@@ -28,6 +28,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.TextStyle
@@ -77,7 +78,7 @@ fun Loading() = Box(Modifier.fillMaxSize().padding(top = 160.dp), contentAlignme
 fun ServerError() {
     var addr by remember { mutableStateOf(Api.base) }
     Column(Modifier.fillMaxSize().padding(18.dp).padding(top = 30.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-        PCard(color = Color(0xFFFFF1EA)) {
+        PCard(color = K.warn) {
             Text("Can't reach the OneKosh server", style = T_title)
             Text(Store.error ?: "", style = T_small)
         }
@@ -96,7 +97,7 @@ fun ServerError() {
 fun Field(value: String, onChange: (String) -> Unit, placeholder: String, minLines: Int = 1, number: Boolean = false, onDone: (() -> Unit)? = null) {
     val shape = RoundedCornerShape(14.dp)
     BasicTextField(value, onChange, Modifier.fillMaxWidth().clip(shape).background(K.card).border(1.5.dp, K.line, shape).padding(14.dp),
-        textStyle = T_body.copy(fontSize = 14.sp), minLines = minLines, singleLine = minLines == 1,
+        textStyle = T_body.copy(fontSize = 14.sp), cursorBrush = SolidColor(K.ink), minLines = minLines, singleLine = minLines == 1,
         keyboardOptions = KeyboardOptions(imeAction = if (onDone != null) ImeAction.Search else ImeAction.Default, keyboardType = if (number) KeyboardType.Decimal else KeyboardType.Text),
         keyboardActions = KeyboardActions(onSearch = { onDone?.invoke() }),
         decorationBox = { inner -> Box { if (value.isEmpty()) Text(placeholder, style = T_body.copy(color = K.muted, fontSize = 14.sp)); inner() } })
@@ -125,7 +126,7 @@ fun AlertRow(a: Alert, nav: NavHostController) {
     val urgent = a.severity == "urgent"
     val bar = when (a.severity) { "urgent" -> K.red2; "info" -> K.green; else -> K.gold }
     val shape = RoundedCornerShape(14.dp)
-    Row(Modifier.fillMaxWidth().clip(shape).background(if (urgent) Color(0xFFFFF1EA) else K.card).border(1.dp, if (urgent) K.red2 else K.line, shape)
+    Row(Modifier.fillMaxWidth().clip(shape).background(if (urgent) K.warn else K.card).border(1.dp, if (urgent) K.red2 else K.line, shape)
         .press {
             when (a.kind) {
                 "item" -> nav.open(if (a.code == "W3") "claim/${a.ref}" else "item/${a.ref}"); "coupon" -> nav.open("coupons")
@@ -174,28 +175,30 @@ fun HomeScreen(nav: NavHostController) {
                 val w = maxWidth; val h = w * (1599f / 1170f)
                 Image(Art.painter(R.drawable.hero_home), "A family and a repair technician among household appliances, in folk-art style",
                     Modifier.fillMaxWidth().height(h), contentScale = ContentScale.FillWidth)
-                Column(Modifier.padding(start = w * .09f, top = h * .011f).width(w * .82f).height(h * .135f),
+                // each painting leaves its own empty places for the title, the search bar and the date
+                val dark = Theme.dark
+                Column(Modifier.padding(start = w * .09f, top = h * (if (dark) .085f else .011f)).width(w * .82f).height(h * (if (dark) .19f else .135f)),
                     horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center) {
-                    Text("OneKosh", style = TextStyle(fontFamily = Serif, fontSize = fixedSp(38f), color = K.red))
-                    Text("✦ Buy · Track · Repair ✦", style = TextStyle(fontFamily = Serif, fontSize = fixedSp(14f), color = K.red))
+                    Text("OneKosh", style = TextStyle(fontFamily = Serif, fontSize = fixedSp(if (dark) 42f else 38f), color = K.heroTitle))
+                    Text("✦ Buy · Track · Repair ✦", style = TextStyle(fontFamily = Serif, fontSize = fixedSp(if (dark) 15f else 14f), color = K.heroTag))
                 }
                 // the search bar: solid and raised so it reads as the main way in, sitting in the painting's frame
-                Row(Modifier.padding(start = w * .1f, top = h * .855f).width(w * .8f).height(56.dp)
+                Row(Modifier.padding(start = w * .1f, top = h * (if (dark) .885f else .855f)).width(w * .8f).height(56.dp)
                     .shadow(10.dp, RoundedCornerShape(28.dp), ambientColor = K.red, spotColor = K.red)
-                    .clip(RoundedCornerShape(28.dp)).background(Color(0xFFFFFDF6)).border(2.dp, K.red, RoundedCornerShape(28.dp))
+                    .clip(RoundedCornerShape(28.dp)).background(K.field).border(2.dp, K.searchLine, RoundedCornerShape(28.dp))
                     .padding(start = 16.dp, end = 6.dp),
                     verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                    Ic("search", 22.dp, K.red, 2.4f)
+                    Ic("search", 22.dp, K.accent, 2.4f)
                     BasicTextField(q, { q = it }, Modifier.weight(1f).semantics { contentDescription = "Search OneKosh in any language" }, singleLine = true,
-                        textStyle = T_body.copy(fontSize = 14.5.sp),
+                        textStyle = T_body.copy(fontSize = 14.5.sp), cursorBrush = SolidColor(K.ink),
                         keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search), keyboardActions = KeyboardActions(onSearch = { search(q) }),
-                        decorationBox = { inner -> Box { if (q.isEmpty()) Text("Ask in any language…", style = T_body.copy(color = Color(0xFF6B5E52), fontSize = 14.5.sp), maxLines = 1); inner() } })
+                        decorationBox = { inner -> Box { if (q.isEmpty()) Text("Ask in any language…", style = T_body.copy(color = K.muted, fontSize = 14.5.sp), maxLines = 1); inner() } })
                     Box(Modifier.size(44.dp).clip(CircleShape).background(K.red).border(1.5.dp, K.gold, CircleShape).press { search(q) }
                         .semantics { contentDescription = "Search" }, contentAlignment = Alignment.Center) {
                         Ic("arrow", 20.dp, K.cream, 2.8f)
                     }
                 }
-                DateChip(Modifier.align(Alignment.TopEnd).padding(top = h * .155f, end = w * .035f)) { Store.sheet = Sheet.Date }
+                DateChip(Modifier.align(Alignment.TopEnd).padding(top = if (dark) 14.dp else h * .155f, end = w * .035f)) { Store.sheet = Sheet.Date }
             }
         }
         item("chips") {
@@ -241,7 +244,7 @@ fun HomeBody(st: AppState, nav: NavHostController) {
             Row(Modifier.height(IntrinsicSize.Min), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                 row.forEach { (route, ic, label, sub) ->
                     OCard(Modifier.weight(1f).fillMaxHeight().semantics(mergeDescendants = true) {}, onClick = { if (route in TABS) nav.goTab(route) else nav.open(route) }) {
-                        Ic(ic, 34.dp, K.red, 1.7f)
+                        Ic(ic, 34.dp, K.accent, 1.7f)
                         Spacer(Modifier.height(4.dp))
                         Text(label, style = T_title.copy(fontSize = 15.sp), maxLines = 2)
                         Text(sub, style = T_small, maxLines = 2)
@@ -318,10 +321,10 @@ fun ItemCard(it: Item, onClick: () -> Unit) {
             DaysPill(it.daysLeft)
         }
         if (it.daysLeft in 0..30) {
-            Row(Modifier.fillMaxWidth().padding(top = 6.dp).clip(RoundedCornerShape(12.dp)).background(Color(0xFFFBF2DF))
-                .border(1.dp, Color(0xFFE9D6A9), RoundedCornerShape(12.dp)).padding(horizontal = 12.dp, vertical = 8.dp),
+            Row(Modifier.fillMaxWidth().padding(top = 6.dp).clip(RoundedCornerShape(12.dp)).background(K.soon)
+                .border(1.dp, K.soonLine, RoundedCornerShape(12.dp)).padding(horizontal = 12.dp, vertical = 8.dp),
                 verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                Text("${it.daysLeft}", style = TextStyle(fontSize = 22.sp, fontWeight = FontWeight.Bold, color = if (it.daysLeft <= 7) Color(0xFFB23A25) else Color(0xFF7A5418)))
+                Text("${it.daysLeft}", style = TextStyle(fontSize = 22.sp, fontWeight = FontWeight.Bold, color = if (it.daysLeft <= 7) K.soonUrgent else K.soonText))
                 Text("days left to claim · claim pack ready", style = T_body.copy(fontSize = 13.sp))
             }
         }
@@ -430,7 +433,7 @@ fun PaymentsBody(st: AppState, nav: NavHostController) {
         // where it goes
         val group = { r: Recurring -> when { r.isEmi -> "Loans and EMIs"; r.service == "insurance" -> "Insurance"
             r.isBill || r.service in setOf("electricity", "gas", "internet", "mobile") -> "Utilities"; else -> "Subscriptions" } }
-        val colors = mapOf("Loans and EMIs" to K.indigo, "Utilities" to K.green, "Insurance" to K.gold2, "Subscriptions" to Color(0xFFB93A26))
+        val colors = mapOf("Loans and EMIs" to K.chartLoans, "Utilities" to K.chartUtilities, "Insurance" to K.chartInsurance, "Subscriptions" to K.chartSubs)
         val sums = st.recurring.groupBy(group).mapValues { (_, v) -> v.sumOf { it.monthly } }
         PCard {
             Text("Where it goes", style = T_h2)
@@ -464,7 +467,7 @@ fun PaymentsBody(st: AppState, nav: NavHostController) {
         }
         st.noCost.forEach { n ->
             PCard(color = K.indigo) {
-                Text("\"No-cost\" EMI check", style = T_kick.copy(color = Color(0xFFF2C46B)))
+                Text("\"No-cost\" EMI check", style = T_kick.copy(color = K.sun))
                 Text("Your phone's no-cost EMI costs ${inr(n.extra)} more", style = T_title.copy(color = K.cream))
                 Text("${n.months} × ${inr(n.instalment)} + ${inr(n.fee)} fee = ${inr(n.months * n.instalment + n.fee)}, for a ${inr(n.price)} price (${n.pct}% extra).",
                     style = T_small.copy(color = K.cream.copy(alpha = .85f)))
@@ -487,7 +490,7 @@ fun CouponsBlock(st: AppState) {
                     Text(inr(st.couponValue), style = TextStyle(fontSize = 21.sp, fontWeight = FontWeight.Bold, color = K.ink))
                     Text("in ${st.couponCount} gift cards and coupons, found in your messages", style = T_small)
                 }
-                Ic("gift", 34.dp, K.red, 1.5f)
+                Ic("gift", 34.dp, K.accent, 1.5f)
             }
         }
         ListBox { active.forEachIndexed { i, c -> if (i > 0) Dashed(); key(c.id) { CouponRow(c) } } }
@@ -530,7 +533,7 @@ fun HomeHeader(st: AppState, nav: NavHostController) {
             }
             Box(Modifier.size(46.dp).clip(CircleShape).background(K.card).border(1.5.dp, K.line, CircleShape)
                 .press { Store.sheet = Sheet.Help }.semantics { contentDescription = "How to use OneKosh" }, contentAlignment = Alignment.Center) {
-                Text("?", style = TextStyle(fontSize = 19.sp, fontWeight = FontWeight.Bold, color = K.red))
+                Text("?", style = TextStyle(fontSize = 19.sp, fontWeight = FontWeight.Bold, color = K.accent))
             }
             // profile: your name, privacy and settings
             Box(Modifier.size(46.dp).clip(CircleShape).background(K.red).border(2.dp, K.gold, CircleShape)
@@ -538,7 +541,7 @@ fun HomeHeader(st: AppState, nav: NavHostController) {
                 if (name.isBlank()) Ic("lock", 20.dp, K.cream) else Text(name.trim().take(1).uppercase(), style = TextStyle(fontFamily = Serif, fontSize = 19.sp, color = K.cream))
             }
         }
-        if (name.isBlank()) Text("Tell us your name", Modifier.press { Store.sheet = Sheet.Profile }, style = T_small.copy(color = K.red, fontWeight = FontWeight.SemiBold))
+        if (name.isBlank()) Text("Tell us your name", Modifier.press { Store.sheet = Sheet.Profile }, style = T_small.copy(color = K.accent, fontWeight = FontWeight.SemiBold))
         // the three numbers that matter, each a way in
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             listOf(Triple("${st.itemCount}", "things tracked", "assets"), Triple(inr(st.monthly), "every month", "payments"),
