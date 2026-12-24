@@ -357,6 +357,11 @@ fun AddScreen(nav: NavHostController) {
                             })
                         }
                     }
+                    PCard {
+                        Text("Have a paper bill or a PDF?", style = T_kick)
+                        Text("OneKosh reads bills, invoices and warranty cards in nine languages and fills in the form. You check it before it's saved.", style = T_small)
+                        Btn("Scan a bill", Modifier.fillMaxWidth()) { Scan.clear(); nav.open("scan") }
+                    }
                     Ornament("Try it live")
                     PCard {
                         Text("Paste any SMS or email, in any language", style = T_kick)
@@ -422,8 +427,10 @@ fun PrivacyScreen(nav: NavHostController) {
         item("hero") { TabHero(R.drawable.hero_vault, tr("privacy"), "Privacy", onBack = { nav.popBackStack() }) { Store.sheet = Sheet.Date } }
         pad("about") {
             OCard {
-                Text("One AI model: ${p.data?.optString("model") ?: "param2-embedding"}", style = T_kick)
+                Text("Understands your messages: ${p.data?.optString("model") ?: "param2-embedding"}", style = T_kick)
                 Text("Messages are filtered on the phone first (OTPs and personal chats never leave it). Balances, account numbers, PAN, Aadhaar, phone numbers, emails and coupon codes are masked. Only that masked text becomes Param 2 embeddings.", style = T_small)
+                Text("Reads your bills: Tesseract, on this phone", Modifier.padding(top = 6.dp), style = T_kick)
+                Text("Photos and PDFs of bills are read inside the app. They are not sent anywhere, and OneKosh doesn't keep them.", style = T_small)
             }
         }
         pad("security") {

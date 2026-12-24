@@ -133,6 +133,8 @@ fun App() {
             composable("automations") { AutomationsScreen(nav) }
             composable("add") { AddScreen(nav) }
             composable("additem/{cat}/{name}") { AddItemScreen(nav, it.arguments?.getString("cat") ?: "", (it.arguments?.getString("name") ?: "").let { n -> if (n == "_") "" else n }) }
+            composable("scan") { ScanScreen(nav) }
+            composable("addscan/{cat}") { AddItemScreen(nav, it.arguments?.getString("cat") ?: "", "", Scan.bill) }
             composable("privacy") { PrivacyScreen(nav) }
         }
         // content scrolls under the status bar; this soft paper fade keeps the clock and icons readable
@@ -317,9 +319,10 @@ fun HelpSheet() {
     listOf(
         "1" to "OneKosh reads your bank SMS, payment alerts and order emails, and fills in your things and payments by itself. You don't type anything.",
         "2" to "Home shows what needs attention today. If OneKosh asks a question, one tap answers it.",
-        "3" to "To find anything, type in the big search bar, in Hindi, English or any Indian language.",
-        "4" to "Something broken? Tap Claim a warranty or Fix a problem. OneKosh prepares everything to show the shop.",
-        "5" to "The bar at the bottom always brings you back: tap Home to start again.",
+        "3" to "Paid in cash, or have an old bill? Tap Add, then Scan a bill. OneKosh reads the photo and fills in the form for you to check.",
+        "4" to "To find anything, type in the big search bar, in Hindi, English or any Indian language.",
+        "5" to "Something broken? Tap Claim a warranty or Fix a problem. OneKosh prepares everything to show the shop.",
+        "6" to "The bar at the bottom always brings you back: tap Home to start again.",
     ).forEach { (n, t) ->
         Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
             Box(Modifier.size(34.dp).clip(CircleShape).background(K.red), contentAlignment = Alignment.Center) { Text(n, color = K.cream, fontWeight = FontWeight.Bold, fontSize = 14.5.sp) }

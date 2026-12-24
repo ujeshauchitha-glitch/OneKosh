@@ -12,12 +12,14 @@ android {
         targetSdk = 37
         versionCode = 2
         versionName = "2.0"
+        ndk { abiFilters += listOf("arm64-v8a", "armeabi-v7a") }     // every phone; the text reader has native code
     }
     buildTypes {
+        debug { ndk { abiFilters += "x86_64" } }                      // and emulators
         release {
             isMinifyEnabled = true
             isShrinkResources = true
-            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"))
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
             signingConfig = signingConfigs.getByName("debug")
         }
     }
@@ -42,4 +44,15 @@ dependencies {
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.2")
     implementation("androidx.biometric:biometric:1.1.0")
     implementation("androidx.fragment:fragment-ktx:1.8.9")
+    // reads the text on photographed bills, on the phone (Tesseract, Apache 2.0)
+    implementation("cz.adaptech.tesseract4android:tesseract4android:4.9.0")
+
+    // the same Tesseract engine for the laptop, so the tests read real pictures of bills
+    testImplementation("junit:junit:4.13.2")
+    val os = System.getProperty("os.name").lowercase(); val arm = System.getProperty("os.arch") in setOf("aarch64", "arm64")
+    val pc = when { "win" in os -> "windows-x86_64"; "mac" in os -> if (arm) "macosx-arm64" else "macosx-x86_64"; else -> if (arm) "linux-arm64" else "linux-x86_64" }
+    for (lib in listOf("javacpp:1.5.14", "leptonica:1.87.0-1.5.14", "tesseract:5.5.3-1.5.14")) {
+        testImplementation("org.bytedeco:$lib")
+        testRuntimeOnly("org.bytedeco:$lib:$pc")
+    }
 }

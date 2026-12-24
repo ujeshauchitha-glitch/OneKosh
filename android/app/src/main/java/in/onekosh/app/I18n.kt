@@ -64,6 +64,9 @@ object I18n {
     /** Second-language text for a key, or "" when the user chose English only. Reads Store.lang, so screens update at once. */
     fun t(key: String): String = if (Store.lang == "en") "" else S[key]?.get(Store.lang) ?: ""
 
+    /** An item's name in every language, to recognise it on a bill. */
+    fun names(id: String): List<String> = CAT[id]?.values?.toList() ?: emptyList()
+
     /** An item's name in the chosen second language ("" for English only). */
     fun cat(id: String, fallback: String = ""): String = if (Store.lang == "en") "" else CAT[id]?.get(Store.lang) ?: fallback
 }

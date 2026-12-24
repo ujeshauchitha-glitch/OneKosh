@@ -1,6 +1,6 @@
 # OneKosh (एक कोष) · Buy · Track · Repair
 
-**BharatGen Embeddathon 2026 · Techfest, IIT Bombay** · Android app · Param 2 Embedding is the only AI model inside
+**BharatGen Embeddathon 2026 · Techfest, IIT Bombay** · Android app
 
 **You never add anything.** Buy as usual. OneKosh reads the bank and UPI SMS, payment notifications and order emails a household already gets, understands them in any Indian language, and keeps every warranty, subscription, autopay, EMI, coupon and gift card in order, from a ₹299 kettle to a car. When something breaks, it prepares the warranty claim for you. It only asks when it isn't sure.
 
@@ -26,11 +26,14 @@
 
 The held-out questions ([`backend/eval/holdout.py`](backend/eval/holdout.py)) were written and frozen (SHA-256 in `holdout.sha256`, 17 Dec 09:19 IST) before this round of tuning; tuning used only the development questions. Full tables, including every question-language → document-language pair, are in [EVALUATION.md](EVALUATION.md).
 
-**Param 2 Embedding is the only AI model in the product.** No LLM, no OCR, no re-ranker, no other embedding model, no face recognition. OneKosh never writes text with AI; it finds, matches, sorts and groups, and ordinary code does dates and arithmetic.
+> **This branch adds bill scanning (OCR), which the competition did not allow.** The version entered in the Embeddathon, with Param 2 as its only AI model and no OCR, is on `main` and in `release/OneKosh.apk`.
+
+**Two AI models:** Param 2 Embedding understands messages and searches, and [Tesseract](https://github.com/tesseract-ocr/tesseract) reads the text on photographed bills. No LLM, no re-ranker, no other embedding model, no face recognition. OneKosh never writes text with AI; it finds, matches, sorts and groups, and ordinary code does dates and arithmetic.
 
 ## What it does
 
 - **Auto-add.** Every message goes through: on-phone filter (OTPs and personal chats dropped) → masking (balances, account numbers, PAN, Aadhaar, phone, email, coupon codes) → Param 2 understanding → items, payments, coupons.
+- **Scan a bill.** Photograph a bill, invoice or warranty card, or pick a photo or PDF. The phone reads it, in English, Hindi, Marathi, Tamil, Telugu, Kannada, Bengali, Gujarati or Urdu, and fills in the add form: item, date, price, shop, warranty and serial number. Anything hard to read is marked, and nothing is saved until you check it.
 - **The one-tap question.** A bank SMS says where and how much, not what. If no order email matches, Param 2 works out the kind of shop and asks once: "₹1,249 at Shree Hardware: Electric iron / LED bulbs / Extension board?"
 - **Warranties (W1–W11):** items found from invoice emails in English, Hindi and Gujarati; warranty lines read by meaning; typical warranty filled in when missing (and labelled); countdowns; return windows; "book a free service before it ends"; care reminders; claim pack; duplicate invoices.
 - **Subscriptions and autopays (S1–S7):** recurring payments found by grouping merchant names across scripts (`NETFLIX.COM MUMBAI` = `नेटफ्लिक्स सदस्यता` = `UPI/Netflix/autopay`), upcoming charges, price rises, free trials ending, two services of the same kind, yearly renewals, failed autopays (Hindi SMS).
@@ -55,7 +58,7 @@ The held-out questions ([`backend/eval/holdout.py`](backend/eval/holdout.py)) we
 - **Masking before Param 2:** account numbers, balances, PAN, Aadhaar, phone numbers, emails and coupon codes are replaced before any text is embedded.
 - **Release build:** shrunk and obfuscated with R8.
 
-**No OCR is used anywhere.** OneKosh reads only text that already exists (SMS, notifications, emails, text PDFs). There is no image or photo reading.
+**Scanned bills stay on the phone.** The reader and its language files are inside the app. The picture is never uploaded or kept: the camera's file is deleted once it has been read. What you save goes the same way as anything added by hand.
 
 ## Every model call
 
@@ -74,6 +77,15 @@ All calls go through one function: `embed(texts, purpose)` in [`backend/embed.py
 | `proto_*` | Fixed example texts in [`backend/catalog.py`](backend/catalog.py): message types, durable/everyday, shop types, product categories, service types, field lines, intents, time phrases, rule templates, manual sections | `understand.idx` |
 
 Everything else is plain Python: regular expressions for amounts, dates and durations; date arithmetic; recurring-gap rules; EMI amortisation; BM25 (evaluation only). `backend/requirements.txt` has no machine-learning packages.
+
+### Reading bills
+Not a Param 2 call, and nothing leaves the phone.
+
+1. [`BillImage.kt`](android/app/src/main/java/in/onekosh/app/BillImage.kt) evens out shadows, straightens the page and removes table lines (plain arithmetic).
+2. Tesseract 5 reads it three or four times with different layouts. For Indian scripts, one pass is English only, because it reads numbers better.
+3. [`BillReader.kt`](android/app/src/main/java/in/onekosh/app/BillReader.kt) lets the passes vote and picks out the date, final total, shop, warranty and so on (plain rules). It catches a ₹ sign misread as a digit, and marks values it isn't sure of.
+
+`./gradlew testDebugUnitTest` runs real scans of 18 sample photos on a laptop. On 14 made-up bills the rules had not been tuned on, each as a clean page and as a simulated phone photo (28 scans), the first run got 28 of 28 dates, 25 of 26 prices, 27 of 28 categories, 27 of 28 warranties and 19 of 28 shop names; it also put a price, marked for checking, on a warranty card that had none. Those rules were improved after that. All samples are printed text; it has not yet been measured on real photos or handwriting.
 
 ### Param 2's 14 jobs
 1. Message type · 2. Long-lasting vs everyday · 3. Type of shop (one-tap choices) · 4. Product category · 5. Finding the right line in a document · 6. Same merchant across spellings and scripts · 7. Service type · 8. Purchase matching (SMS ↔ email) · 9. Linking and duplicates · 10. Problem → manual section · 11. Item → service centre · 12. Rule sentence → rule template · 13. Search · 14. Intent and time phrases.
@@ -143,10 +155,10 @@ Entirely synthetic and fictional: the Kulkarni family of Pune, 188 messages (Jul
 ## Limitations
 
 - The demo reads a synthetic message feed. Reading real SMS and notifications on the phone (and Gmail) uses the same pipeline but is not wired up in this build.
-- No OCR, by design: photos of paper bills are not read, because OCR isn't allowed in this competition.
+- Bill scanning expects printed text. Handwritten bills mostly won't read, shop names in Indian scripts can be a letter out, and O and 0 can be swapped in serial numbers. PDFs are read up to three pages.
 - OneKosh never pays, cancels or changes anything with money.
 - Phase 2: RBI Account Aggregator, DigiLocker, retailer partnerships, Play Store release (needs Google's review for SMS access).
 
 ## Credits
 
-FastAPI, Uvicorn, NumPy, httpx, cryptography, Jetpack Compose, Vite, Capacitor (archived prototype), Google Fonts (Inter, Tiro Devanagari Hindi, Noto Sans Devanagari/Tamil/Gujarati).
+FastAPI, Uvicorn, NumPy, httpx, cryptography, Tesseract OCR and its `tessdata_fast` language files (Apache 2.0), Tesseract4Android (Apache 2.0), Jetpack Compose, Vite, Capacitor (archived prototype), Google Fonts (Inter, Tiro Devanagari Hindi, Noto Sans Devanagari/Tamil/Gujarati).

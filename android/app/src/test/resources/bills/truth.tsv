@@ -1,0 +1,19 @@
+file	language	date	price	shop	category	brand	warranty months	serial
+en_gst	en	2026-03-14	32490	Shree Ganesh Electronics	washing_machine	LG	24	603PNKR0A412
+en_slip	en	2026-11-05	2499	Kitchen Bazaar	pressure_cooker	Prestige	60	-
+en_online	en	2025-10-03	38900	Kaveri Digital Retail Pvt Ltd	television	Sony	-	-
+en_card	en	2026-05-09	-	Mahesh Electricals, Nashik	ceiling_fan	Crompton	24	CR24K7719203
+ta	ta	2026-07-21	4850	முருகன் எலக்ட்ரானிக்ஸ்	mixer_grinder	Preethi	24	-
+ur	ur	2026-01-30	18990	نور الیکٹرانکس	washing_machine	Samsung	24	-
+h_ac	en	2026-03-14	38000	COOL ZONE APPLIANCES	air_conditioner	Voltas	12	-
+h_phone	en	2026-11-03	41999	Mobile World	smartphone	Samsung	12	356789104523671
+h_small	en	2026-08-21	1345	Sri Lakshmi Electricals	electric_iron	Havells	24	-
+h_scooter	en	2026-01-19	110670	Sahyadri Motors	scooter	Honda	36	-
+h_mattress	en	2026-06-07	12499	SleepNest Furniture LLP	mattress	Wakefit	120	-
+h_purifier	en	2026-05-11	-	Om Traders, Jaipur	water_purifier	Kent	12	KG22B0918834
+h_hi	hi	2026-10-23	3000	गुप्ता बर्तन भंडार	pressure_cooker	Prestige	60	-
+h_mr	mr	2026-11-03	18999	पाटील मोबाईल	smartphone	Samsung	12	-
+h_te	te	2026-04-19	24990	శ్రీ సాయి హోమ్ అప్లయన్సెస్	washing_machine	-	24	-
+h_kn	kn	2026-09-28	2350	ಕಾವೇರಿ ಸ್ಟೋರ್ಸ್	ceiling_fan	Usha	24	-
+h_bn	bn	2026-07-08	16490	সেন ব্রাদার্স	refrigerator	Godrej	12	-
+h_gu	gu	2026-12-12	1790	પટેલ સ્ટોર્સ	ceiling_fan	Bajaj	24	-

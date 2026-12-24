@@ -24,23 +24,24 @@ import java.time.temporal.ChronoUnit
 private val SHOPS = listOf("Amazon", "Flipkart", "Croma", "Reliance Digital", "Local shop")
 private val WARRANTY = listOf(0 to "None", 6 to "6 months", 12 to "1 year", 24 to "2 years", 36 to "3 years", 60 to "5 years")
 
-/** Adding something by hand: asks what it is, when and where it was bought, the price and the warranty. */
+/** Adding something by hand, or checking what a scanned bill says: what it is, when and where it was bought, the price and the warranty. */
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
 @Composable
-fun AddItemScreen(nav: NavHostController, catId: String, typed: String) {
+fun AddItemScreen(nav: NavHostController, catId: String, typed: String, scan: Bill? = null) {
     val cats = rememberReq<JSONArray>()
     LaunchedEffect(Unit) { cats.run { JSONArray(Api.get("/api/categories")) } }
     val cat = cats.data?.let { a -> (0 until a.length()).map { a.getJSONObject(it) }.find { it.getString("id") == catId } }
     val typical = cat?.optInt("warranty_months", 12) ?: 12
     val today = LocalDate.parse(Store.today)
 
-    var name by rememberSaveable { mutableStateOf(typed) }
-    var brand by rememberSaveable { mutableStateOf("") }
-    var bought by rememberSaveable { mutableStateOf(Store.today) }
-    var price by rememberSaveable { mutableStateOf("") }
-    var shop by rememberSaveable { mutableStateOf("") }
-    var months by rememberSaveable(typical) { mutableIntStateOf(typical) }
-    var serial by rememberSaveable { mutableStateOf("") }
+    var name by rememberSaveable { mutableStateOf(scan?.name ?: typed) }
+    var brand by rememberSaveable { mutableStateOf(scan?.brand ?: "") }
+    val future = scan?.bought?.takeIf { it.isAfter(today) }          // a bill from after the app's demo date can't be added yet
+    var bought by rememberSaveable { mutableStateOf(scan?.bought?.takeIf { future == null }?.toString() ?: Store.today) }
+    var price by rememberSaveable { mutableStateOf(scan?.price?.let { p -> if (p % 1.0 == 0.0) p.toLong().toString() else "%.2f".format(java.util.Locale.US, p) } ?: "") }
+    var shop by rememberSaveable { mutableStateOf(scan?.shop ?: "") }
+    var months by rememberSaveable(typical) { mutableIntStateOf(scan?.months ?: typical) }
+    var serial by rememberSaveable { mutableStateOf(scan?.serial ?: "") }
     var picking by remember { mutableStateOf(false) }
     var saving by remember { mutableStateOf(false) }
 
@@ -62,7 +63,8 @@ fun AddItemScreen(nav: NavHostController, catId: String, typed: String) {
                             Text(I18n.cat(catId, cat?.optString("hi") ?: ""), style = T_small)
                         }
                     }
-                    Text("Fill in what you know. Only the date is needed; everything else can be added later.", style = T_small)
+                    Text(if (scan != null) "Filled in from your bill. Please check it against the paper before you save."
+                         else "Fill in what you know. Only the date is needed; everything else can be added later.", style = T_small)
                 }
 
                 PCard {
@@ -74,6 +76,11 @@ fun AddItemScreen(nav: NavHostController, catId: String, typed: String) {
                 PCard {
                     Text("2 · When did you buy it?", style = T_kick)
                     Text(dLong(bought), style = T_title)
+                    when {
+                        future != null -> Hint("The bill says ${dLong(future.toString())}, which is after the app's demo date. Change the date from the calendar button first, or pick another here.")
+                        scan != null && scan.bought == null -> Hint("The date wasn't found on the bill, so this is today. Please set it.")
+                        scan?.unsure?.contains("date") == true -> Hint("This was hard to read. Please check it.")
+                    }
                     FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                         Chip("Today", bought == Store.today) { bought = Store.today }
                         Chip("Yesterday", bought == today.minusDays(1).toString()) { bought = today.minusDays(1).toString() }
@@ -85,6 +92,7 @@ fun AddItemScreen(nav: NavHostController, catId: String, typed: String) {
                     Text("3 · Price and shop", style = T_kick)
                     Field(price, { v -> price = v.filter { it.isDigit() || it == '.' || it == ',' }.take(10) }, "Price paid in ₹ (optional)", number = true)
                     if (!priceOk) Text("Please type the price as a number, e.g. 2499.", style = T_small.copy(color = K.accent))
+                    if (scan?.unsure?.contains("price") == true) Hint("The price was hard to read. Please check it.")
                     Field(shop, { shop = it.take(60) }, "Where did you buy it? (optional)")
                     FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                         SHOPS.forEach { s -> Chip(s, shop == s) { shop = if (shop == s) "" else s } }
@@ -93,9 +101,10 @@ fun AddItemScreen(nav: NavHostController, catId: String, typed: String) {
 
                 PCard {
                     Text("4 · Warranty", style = T_kick)
-                    Text("Usually ${months(typical)} for this kind of thing. Check the warranty card or bill and change it if needed.", style = T_small)
+                    if (scan?.months != null) { if ("months" in scan.unsure) Hint("${warrantyText(scan.months)}, but this was hard to read. Please check it.") else Text("Your bill says ${warrantyText(scan.months)}.", style = T_small) }
+                    else Text("Usually ${warrantyText(typical)} for this kind of thing. Check the warranty card or bill and change it if needed.", style = T_small)
                     FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                        (WARRANTY + if (WARRANTY.none { it.first == typical }) listOf(typical to months(typical)) else emptyList())
+                        (WARRANTY + listOfNotNull(typical, scan?.months).distinct().filter { m -> WARRANTY.none { it.first == m } }.map { it to warrantyText(it) })
                             .sortedBy { it.first }.forEach { (m, l) -> Chip(l, months == m) { months = m } }
                     }
                     Text(
@@ -106,6 +115,7 @@ fun AddItemScreen(nav: NavHostController, catId: String, typed: String) {
                         }, style = T_title.copy(color = if (months > 0 && left in 0..30) K.accent else K.ink),
                     )
                     Field(serial, { serial = it.take(40) }, "Serial number (optional, on the sticker)")
+                    if (scan?.serial != null) Hint("Check the serial number letter by letter: O and 0, or I and 1, look alike in a photo.")
                 }
 
                 Btn(if (saving) "Saving…" else "Save", Modifier.fillMaxWidth(), enabled = !saving && cat != null && priceOk) {
@@ -118,6 +128,7 @@ fun AddItemScreen(nav: NavHostController, catId: String, typed: String) {
                                 .put("store", shop.trim().ifBlank { "Added by you" }).put("brand", if (brand.isBlank()) JSONObject.NULL else brand.trim())
                                 .put("warranty_months", months).put("serial", serial.trim()).put("score", 1.0))
                             Store.toast(if (months > 0) "Added. Warranty tracked until ${dLong(ends.toString())}." else "Added to My things.")
+                            if (scan != null) Scan.clear()
                             Store.changed(); nav.goTab("assets")
                         } finally { saving = false }
                     }
@@ -151,7 +162,10 @@ fun AddItemScreen(nav: NavHostController, catId: String, typed: String) {
     }
 }
 
-private fun months(m: Int) = when {
+@Composable
+private fun Hint(text: String) = Text(text, style = T_small.copy(color = K.accent))
+
+fun warrantyText(m: Int) = when {
     m == 0 -> "no warranty"; m % 12 == 0 -> if (m == 12) "1 year" else "${m / 12} years"; else -> "$m months"
 }
 
